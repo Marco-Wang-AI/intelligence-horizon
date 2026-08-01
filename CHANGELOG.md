@@ -6,6 +6,8 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-08-01
+
 #### Added
 
 - Add a sourced AGI signal for GPT-5.6 launching as Codex joins the ChatGPT desktop app, weighted at 90 meters closer.
@@ -91,6 +93,7 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 - Chinese survey through Wenjuanxing and English survey through Google Forms.
 - Biweekly update cadence and open-source contribution templates.
 
-[Unreleased]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Marco-Wang-AI/intelligence-horizon/releases/tag/v1.0.0

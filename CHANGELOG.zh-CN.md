@@ -6,6 +6,8 @@
 
 ## [尚未发布]
 
+## [1.2.0] - 2026-08-01
+
 #### 新增
 
 - 新增 GPT-5.6 上线、Codex 并入 ChatGPT 桌面端的 AGI 信号，权重为靠近 90 米，并附 OpenAI 官方来源。
@@ -92,6 +94,7 @@
 - 中文问卷星与英文 Google Forms 投票入口。
 - 双周更新节奏和开源贡献模板。
 
-[尚未发布]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.1.0...HEAD
+[尚未发布]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Marco-Wang-AI/intelligence-horizon/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Marco-Wang-AI/intelligence-horizon/releases/tag/v1.0.0
