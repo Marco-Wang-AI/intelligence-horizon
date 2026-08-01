@@ -8,6 +8,7 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 
 #### Added
 
+- Add a sourced AGI signal for GPT-5.6 launching as Codex joins the ChatGPT desktop app, weighted at 90 meters closer.
 - Add the Cloudflare Web Analytics snippet so the public site can report page views and visits.
 - Add an internal analytics test mode and `test.html` entry point so production testing does not pollute public traffic metrics.
 - Add a weekly Cloudflare Analytics report script that saves local Markdown summaries under `reports/analytics/`.
@@ -32,6 +33,14 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 - Refresh Elon Musk's avatar with Tesla Roadster, xAI, GPU compute, and SpaceX cues, and rename his radar tag to "the first-principles engineer".
 - Refresh Andrew Ng's avatar with Coursera, DeepLearning.AI, Google Brain, and Baidu AI cues, and rename his radar tag to "the AI educator at scale".
 - Refresh Jensen Huang's avatar with CUDA, DGX-1, gaming GPU, Taiwan night-market, and early-work visual cues, and rename his radar tag to "the Leather-Jacket Visionary".
+
+#### Changed
+
+- Update Demis Hassabis' AGI signal to his July 2026 view that AGI may be only a few short years away and humanity is at the foothills of the singularity, retaining its 90-meters-closer weight.
+- Replace the Kimi K2 radar note with Kimi K3's open-weight, native-multimodal agentic release, weighted at 60 meters closer.
+- Update the SSI signal to its NVIDIA strategic partnership and order-of-magnitude compute expansion, weighted at 60 meters closer.
+- Advance the biweekly pulse dates to August 1 and August 15, 2026.
+- Publish the first definition-ballot snapshot from 5 valid responses, including vote counts and newly leading AGI and ASI definitions.
 
 ## [1.1.0] - 2026-06-07
 

@@ -13,9 +13,9 @@ const copy = {
     signalsCta: "See what changed",
     updateCadence: "Updated every two weeks",
     currentIssueLabel: "Current pulse",
-    currentIssueDate: "June 6, 2026",
+    currentIssueDate: "August 1, 2026",
     nextIssueLabel: "Next pulse",
-    nextIssueDate: "June 20, 2026",
+    nextIssueDate: "August 15, 2026",
     agiLabel: "AGI radar",
     agiExpansion: "General artificial intelligence",
     asiExpansion: "Artificial superintelligence",
@@ -25,7 +25,7 @@ const copy = {
       "The year at the radar center is the current expert forecast for AGI; the distance below each portrait shows whether that signal pulls the forecast closer or pushes it farther away.",
     asiRadarHint:
       "The year at the radar center is the current expert forecast for ASI; the distance below each portrait shows whether that signal pulls the forecast closer or pushes it farther away.",
-    mobileUpdateSummary: "Biweekly · Current: Jun 6 · Next: Jun 20",
+    mobileUpdateSummary: "Biweekly · Current: Aug 1 · Next: Aug 15",
     radarVoteCta: "Add your forecast",
     clockPositionLabel: "Forecast center",
     clockKeyEarlier: "closer",
@@ -40,15 +40,17 @@ const copy = {
     definitionsTitle: "Same acronym. Very different meanings.",
     agiDefinitionTitle: "Current radar definition",
     agiDefinitionCopy:
-      "Highly autonomous AI that can outperform humans at most economically valuable work.",
+      "AGI is reached when AI becomes smarter than the smartest individual human.",
     asiDefinitionTitle: "Current radar definition",
     asiDefinitionCopy:
-      "AI that greatly exceeds human cognitive performance in virtually all domains of interest.",
+      "Powerful AI is like a country of Nobel-level geniuses in a datacenter, working autonomously and much faster than humans.",
     definitionSource: "Reference",
     definitionCandidate: "candidate definition",
     definitionSourceShort: "source",
     definitionUpdateNote:
       "The current definitions are reviewed every two weeks using the vote results; leading candidates may enter the next radar update.",
+    definitionResultNote:
+      "First ballot snapshot: 5 valid responses. Elon Musk leads AGI with 2 votes (40%); Dario Amodei leads ASI with 2 votes (40%).",
     anonymousAuthor: "Anonymous radar watcher",
     fictionEyebrow: "Sci-fi receipts",
     fictionTitle: "Science fiction has its own AI timeline.",
@@ -62,7 +64,7 @@ const copy = {
     pulseTitle: "Pick a year. Add a definition if you feel brave.",
     pulseCopy:
       "Dates are only half the fun. The other half is watching people disagree about what AGI and ASI actually mean.",
-    pulseNote: "The first public snapshot will appear after launch.",
+    pulseNote: "The first definition ballot is now live: 5 valid responses so far. Keep voting and the next pulse may move again.",
     surveyPanelEyebrow: "Two doors, one radar",
     votesLabel: "votes",
     externalSurveyTitle: "Add your signal",
@@ -102,9 +104,9 @@ const copy = {
     signalsCta: "看看为什么变了",
     updateCadence: "每两周更新",
     currentIssueLabel: "本期",
-    currentIssueDate: "2026 年 6 月 6 日",
+    currentIssueDate: "2026 年 8 月 1 日",
     nextIssueLabel: "下期",
-    nextIssueDate: "2026 年 6 月 20 日",
+    nextIssueDate: "2026 年 8 月 15 日",
     agiLabel: "AGI 雷达",
     agiExpansion: "通用人工智能",
     asiExpansion: "超级人工智能",
@@ -112,7 +114,7 @@ const copy = {
     publicLabelShort: "大众感受",
     agiRadarHint: "雷达中心年份，是专家目前预测 AGI 到来的时间；头像下方的距离，表示这条信号让预测更近还是更远。",
     asiRadarHint: "雷达中心年份，是专家目前预测 ASI 到来的时间；头像下方的距离，表示这条信号让预测更近还是更远。",
-    mobileUpdateSummary: "双周更新 · 本期 6 月 6 日 · 下期 6 月 20 日",
+    mobileUpdateSummary: "双周更新 · 本期 8 月 1 日 · 下期 8 月 15 日",
     radarVoteCta: "投下你的预测",
     clockPositionLabel: "预测中心",
     clockKeyEarlier: "靠近中心",
@@ -126,13 +128,15 @@ const copy = {
     definitionsEyebrow: "定义投票",
     definitionsTitle: "同一个缩写，大家说的可能不是同一件事。",
     agiDefinitionTitle: "小雷达当前定义",
-    agiDefinitionCopy: "高度自主，并能在大多数有经济价值工作上超过人类的 AI。",
+    agiDefinitionCopy: "当 AI 比最聪明的单个人类更聪明时，就达到了 AGI。",
     asiDefinitionTitle: "小雷达当前定义",
-    asiDefinitionCopy: "在几乎所有重要认知领域都大幅超过人类表现的 AI。",
+    asiDefinitionCopy: "强大 AI 就像“数据中心里的天才之国”：达到诺奖级水平，能自主工作，并远快于人类。",
     definitionSource: "参考来源",
     definitionCandidate: "候选定义",
     definitionSourceShort: "来源",
     definitionUpdateNote: "当前定义每两周根据投票更新；排名靠前的候选，会进入下一期小雷达。",
+    definitionResultNote:
+      "首期投票快照：共 5 份有效回答。AGI 当前领先为埃隆·马斯克（2 票，40%）；ASI 当前领先为达里奥·阿莫迪（2 票，40%）。",
     anonymousAuthor: "匿名雷达员",
     fictionEyebrow: "科幻彩蛋",
     fictionTitle: "科幻作品，也有自己的 AI 时间表。",
@@ -145,7 +149,7 @@ const copy = {
     pulseTitle: "选一个年份，也可以顺手写一句定义。",
     pulseCopy:
       "只猜时间还不够好玩。AGI、ASI 到底算什么，每个人心里的答案可能都不一样。",
-    pulseNote: "首批投票收集后，这里会更新公开结果。",
+    pulseNote: "首期定义投票已经更新，目前共 5 份有效回答。欢迎继续投票，下一期结果还会变化。",
     surveyPanelEyebrow: "两个入口，同一只雷达",
     votesLabel: "票",
     externalSurveyTitle: "加入你的信号",
@@ -214,23 +218,26 @@ const fallbackDefinitions = {
   agi: [
     {
       text: {
-        en: "AGI is a highly autonomous system that outperforms humans at most economically valuable work.",
-        zh: "AGI 是高度自主，并能在大多数有经济价值的工作上超过人类的系统。",
+        en: "AGI is reached when AI becomes smarter than the smartest individual human.",
+        zh: "当 AI 比最聪明的单个人类更聪明时，就达到了 AGI。",
       },
-      author: { en: "OpenAI Charter", zh: "OpenAI 宪章" },
-      source: { name: "OpenAI", url: "https://openai.com/charter/" },
-      votes: 0,
+      author: { en: "Elon Musk", zh: "埃隆·马斯克" },
+      source: {
+        name: "Ars Technica interview coverage",
+        url: "https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/",
+      },
+      votes: 2,
     },
   ],
   asi: [
     {
       text: {
-        en: "ASI is an intellect that greatly exceeds human cognitive performance across virtually every domain of interest.",
-        zh: "ASI 是在几乎所有重要领域都大幅超过人类认知表现的智能。",
+        en: "Powerful AI is like a country of Nobel-level geniuses in a datacenter, working autonomously and much faster than humans.",
+        zh: "强大 AI 就像“数据中心里的天才之国”：达到诺奖级水平，能自主工作，并远快于人类。",
       },
-      author: { en: "Nick Bostrom", zh: "尼克·博斯特罗姆" },
-      source: { name: "Nick Bostrom", url: "https://nickbostrom.com/superintelligence" },
-      votes: 0,
+      author: { en: "Dario Amodei", zh: "达里奥·阿莫迪" },
+      source: { name: "Machines of Loving Grace", url: "https://www.darioamodei.com/essay/machines-of-loving-grace" },
+      votes: 2,
     },
   ],
 };
@@ -478,7 +485,7 @@ function radarEventsForTarget(target) {
   const targetEvents = sortedEvents().filter((item) => item.target === target && item.date !== "Always");
   const featured = targetEvents.slice(0, 4);
   if (target === "AGI") {
-    const yangIndex = featured.findIndex((item) => item.id === "yang-zhilin-agentic-k2");
+    const yangIndex = featured.findIndex((item) => item.id === "yang-zhilin-kimi-k3-2026-07");
     const liang = targetEvents.find((item) => item.id === "liang-wenfeng-agi-as-goal");
     const alreadyFeatured = featured.some((item) => item.id === "liang-wenfeng-agi-as-goal");
     if (yangIndex !== -1 && liang && !alreadyFeatured) {
@@ -627,6 +634,7 @@ async function renderDefinitions() {
   ["agi", "asi"].forEach((type) => {
     const list = document.querySelector(`#${type}-definition-list`);
     const starter = starterDefinitions[type].map((definition) => ({ ...definition, type }));
+    const totalVotes = starter.reduce((sum, definition) => sum + Number(definition.votes || 0), 0);
     list.innerHTML = starter
       .sort((a, b) => Number(b.votes || 0) - Number(a.votes || 0))
       .slice(0, 5)
@@ -638,8 +646,10 @@ async function renderDefinitions() {
                 definition.author?.[language] || definition.author?.en || copy[language].anonymousAuthor,
               )}</strong>
               <small>${
-                Number(definition.votes || 0) > 0
-                  ? `${Number(definition.votes)} ${copy[language].votesLabel}`
+                totalVotes > 0
+                  ? `${Number(definition.votes || 0)} ${copy[language].votesLabel} · ${Math.round(
+                      (Number(definition.votes || 0) / totalVotes) * 100,
+                    )}%`
                   : copy[language].definitionCandidate
               }</small>
             </div>

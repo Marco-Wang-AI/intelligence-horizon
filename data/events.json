@@ -1,7 +1,7 @@
 [
   {
-    "id": "deepmind-few-years-2026-05",
-    "date": "2026-05",
+    "id": "openai-gpt56-codex-chatgpt-2026-07",
+    "date": "2026-07",
     "target": "AGI",
     "deltaMeters": -90,
     "confidence": {
@@ -9,12 +9,48 @@
       "zh": "中"
     },
     "title": {
-      "en": "DeepMind leadership says society has only a few years to prepare",
-      "zh": "DeepMind 负责人称社会只剩几年准备时间"
+      "en": "GPT-5.6 arrives as Codex joins the ChatGPT desktop app",
+      "zh": "GPT-5.6 上线，Codex 并入 ChatGPT 桌面端"
     },
     "body": {
-      "en": "A frontier-lab leader frames AGI as something to prepare for soon, not someday.",
-      "zh": "前沿实验室负责人把 AGI 说成了需要尽快准备的事，而不是很遥远的概念。"
+      "en": "A stronger frontier model plus Work and Codex agents in one desktop workspace makes capable AI more general and usable. It is a meaningful capability signal, not proof of AGI.",
+      "zh": "更强的前沿模型，加上 Work 与 Codex 智能体汇入同一个桌面工作空间，让高能力 AI 更通用、更容易进入日常工作；这是重要的能力信号，但还不是 AGI 的证明。"
+    },
+    "persona": {
+      "initials": "SA",
+      "name": "Sam Altman",
+      "nameZh": "山姆·奥特曼",
+      "nickname": {
+        "en": "the lab-to-world operator",
+        "zh": "把 ChatGPT 推向世界的操盘手"
+      },
+      "avatar": "sam",
+      "image": "./assets/avatars/openai-lab-mascot.png",
+      "imageFull": "./assets/avatar-originals/openai-lab-mascot.png",
+      "tone": "blue"
+    },
+    "source": {
+      "name": "OpenAI / Codex Changelog",
+      "url": "https://developers.openai.com/codex/whats-new"
+    },
+    "category": "frontier_product_signal"
+  },
+  {
+    "id": "deepmind-singularity-foothills-2026-07",
+    "date": "2026-07",
+    "target": "AGI",
+    "deltaMeters": -90,
+    "confidence": {
+      "en": "medium",
+      "zh": "中"
+    },
+    "title": {
+      "en": "Demis Hassabis says AGI may be only a few short years away",
+      "zh": "哈萨比斯：AGI 可能只剩短短几年"
+    },
+    "body": {
+      "en": "The DeepMind CEO says humanity is at the foothills of the singularity, reinforcing his near-term AGI outlook.",
+      "zh": "这位 DeepMind CEO 认为人类正站在奇点的山脚，再次明确了他对 AGI 近期到来的判断。"
     },
     "persona": {
       "initials": "DH",
@@ -31,7 +67,7 @@
     },
     "source": {
       "name": "Axios",
-      "url": "https://www.axios.com/2026/05/26/deepmind-ceo-demis-hassabis"
+      "url": "https://www.axios.com/2026/07/14/demis-hassabis-ai-regulation-google-deepmind"
     },
     "category": "expert_prediction"
   },
@@ -180,8 +216,8 @@
     "category": "china_frontier_lab_signal"
   },
   {
-    "id": "yang-zhilin-agentic-k2",
-    "date": "2025-07",
+    "id": "yang-zhilin-kimi-k3-2026-07",
+    "date": "2026-07",
     "target": "AGI",
     "deltaMeters": -60,
     "confidence": {
@@ -189,12 +225,12 @@
       "zh": "中"
     },
     "title": {
-      "en": "Yang Zhilin pushes the agentic LLM route",
-      "zh": "杨植麟押注 Agentic LLM 路线"
+      "en": "Yang Zhilin's Kimi K3 pushes open agentic AI toward the frontier",
+      "zh": "杨植麟与 Kimi K3 把开放式 Agentic AI 推向前沿"
     },
     "body": {
-      "en": "Kimi K2 and agentic model discussions make general-purpose AI feel more like a workflow layer, not only a chat box.",
-      "zh": "Kimi K2 和 Agentic LLM 的讨论，让通用 AI 更像工作流底座，而不只是聊天框。"
+      "en": "The 2.8T open-weight model combines native vision, a 1M-token context, and long-horizon coding. It moves the radar closer, but remains a model release rather than evidence of AGI.",
+      "zh": "这款 2.8T 开放权重模型同时具备原生视觉、百万 token 上下文和长程编码能力。它会让雷达靠近，但仍是一次模型发布，不是 AGI 已经到来的证据。"
     },
     "persona": {
       "initials": "YZ",
@@ -210,8 +246,8 @@
       "tone": "coral"
     },
     "source": {
-      "name": "BAAI / Podwise",
-      "url": "https://hub.baai.ac.cn/view/38119"
+      "name": "Kimi / Moonshot AI",
+      "url": "https://github.com/MoonshotAI/Kimi-K3"
     },
     "category": "china_product_capability"
   },
@@ -252,21 +288,21 @@
     "category": "asi_human_agency_signal"
   },
   {
-    "id": "sutskever-ssi-2024-06",
-    "date": "2024-06",
+    "id": "sutskever-ssi-nvidia-2026-07",
+    "date": "2026-07",
     "target": "ASI",
-    "deltaMeters": -45,
+    "deltaMeters": -60,
     "confidence": {
       "en": "medium",
       "zh": "中"
     },
     "title": {
-      "en": "Ilya Sutskever starts SSI as a straight-shot superintelligence lab",
-      "zh": "伊利亚创办 SSI，直奔安全超级智能"
+      "en": "SSI and NVIDIA scale a straight shot at safe superintelligence",
+      "zh": "SSI 与 NVIDIA 联手，把安全超级智能推向十倍算力阶段"
     },
     "body": {
-      "en": "SSI makes safe superintelligence its only goal and product roadmap. It pulls the ASI radar closer, but the safety-first framing keeps the signal measured.",
-      "zh": "SSI 把安全超级智能作为唯一目标和产品路线图。这会让 ASI 雷达靠近一点，但“安全优先”的语境让它不该被算成激进加速信号。"
+      "en": "NVIDIA's investment and Vera Rubin access are set to increase SSI's compute by an order of magnitude. That is a serious scaling signal, though SSI has not yet shown a public model or research result.",
+      "zh": "NVIDIA 的投资与 Vera Rubin 平台将让 SSI 的算力提升一个数量级。这是一条明确的规模化信号，但 SSI 仍未公开模型或研究成果，所以权重保持克制。"
     },
     "persona": {
       "initials": "IS",
@@ -282,8 +318,8 @@
       "tone": "blue"
     },
     "source": {
-      "name": "Safe Superintelligence Inc.",
-      "url": "https://ssi.inc/"
+      "name": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
     },
     "category": "asi_safety_lab_signal"
   },

@@ -13,7 +13,7 @@
         "name": "OpenAI",
         "url": "https://openai.com/charter/"
       },
-      "votes": 0
+      "votes": 1
     },
     {
       "text": {
@@ -28,7 +28,7 @@
         "name": "Big Technology interview",
         "url": "https://www.bigtechnology.com/p/google-deepmind-ceo-demis-hassabis"
       },
-      "votes": 0
+      "votes": 1
     },
     {
       "text": {
@@ -58,7 +58,7 @@
         "name": "Ars Technica interview coverage",
         "url": "https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/"
       },
-      "votes": 0
+      "votes": 2
     },
     {
       "text": {
@@ -73,7 +73,7 @@
         "name": "Waves interview (TechNews transcript)",
         "url": "https://technews.tw/2025/01/29/deepseek-founder-interview-2/"
       },
-      "votes": 0
+      "votes": 1
     }
   ],
   "asi": [
@@ -105,7 +105,7 @@
         "name": "OpenAI",
         "url": "https://openai.com/index/governance-of-superintelligence/"
       },
-      "votes": 0
+      "votes": 1
     },
     {
       "text": {
@@ -120,7 +120,7 @@
         "name": "The Atlantic",
         "url": "https://www.theatlantic.com/technology/2026/02/do-you-feel-agi-yet/685845/"
       },
-      "votes": 0
+      "votes": 1
     },
     {
       "text": {
@@ -135,7 +135,7 @@
         "name": "Machines of Loving Grace",
         "url": "https://www.darioamodei.com/essay/machines-of-loving-grace"
       },
-      "votes": 0
+      "votes": 2
     },
     {
       "text": {
@@ -150,7 +150,7 @@
         "name": "OpenAI Superalignment",
         "url": "https://openai.com/index/introducing-superalignment/"
       },
-      "votes": 0
+      "votes": 1
     }
   ]
 }

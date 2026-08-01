@@ -8,6 +8,7 @@
 
 #### 新增
 
+- 新增 GPT-5.6 上线、Codex 并入 ChatGPT 桌面端的 AGI 信号，权重为靠近 90 米，并附 OpenAI 官方来源。
 - 接入 Cloudflare Web Analytics 统计代码，用于查看线上站点访问量和访问次数。
 - 新增内部测试访问入口 `test.html`，测试链接不会加载 Cloudflare 统计脚本，避免污染正式访问数据。
 - 新增每周 Cloudflare 访问统计脚本，可将访问量、来源、地区、设备和性能指标保存为本地 Markdown 周报。
@@ -33,6 +34,14 @@
 - 更新埃隆·马斯克头像，加入 Tesla Roadster、xAI、GPU 算力和 SpaceX 相关视觉元素，并将雷达标签更新为“第一性工程师 / the first-principles engineer”。
 - 更新吴恩达头像，加入 Coursera、DeepLearning.AI、Google Brain 和百度 AI 相关视觉元素，并将雷达标签更新为“AI 布道者 / the AI educator at scale”。
 - 更新黄仁勋头像，加入 CUDA、DGX-1、游戏显卡、台湾夜市和早年打工相关视觉元素，并将雷达标签更新为“皮衣教主 / the Leather-Jacket Visionary”。
+
+#### 调整
+
+- 将哈萨比斯的 AGI 信号更新为 2026 年 7 月的最新判断：AGI 可能只剩短短几年，人类正站在奇点的山脚；权重仍为靠近 90 米。
+- 将 Kimi K2 雷达记录升级为 Kimi K3 的开放权重、原生多模态 Agentic 模型信号，权重为靠近 60 米。
+- 将 SSI 信号更新为与 NVIDIA 的长期战略合作及十倍算力扩展，权重为靠近 60 米。
+- 将双周雷达日期更新为 2026 年 8 月 1 日与 8 月 15 日。
+- 发布首期定义投票快照：纳入 5 份有效回答，展示各候选票数，并更新本期领先的 AGI 与 ASI 定义。
 
 ## [1.1.0] - 2026-06-07
 
