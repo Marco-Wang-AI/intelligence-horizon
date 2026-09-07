@@ -1,0 +1,271 @@
+[
+  {
+    "id": "astra-arc-2026-09",
+    "date": "2026-09-03",
+    "target": "AGI",
+    "deltaMeters": -120,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "OpenAI / ARC Prize",
+      "nameZh": "OpenAI / ARC Prize",
+      "initials": "AI",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "GPT-6 Astra 在陌生环境中学习、规划与行动",
+      "en": "GPT-6 Astra learns and plans in unfamiliar environments"
+    },
+    "body": {
+      "zh": "ARC Prize 测得标准框架 62.7%，保留推理状态的适配框架 99.9%。对未知任务的适应能力明显增强。",
+      "en": "ARC Prize reports 62.7% in its standard harness and 99.9% with a state-preserving provider adapter, showing stronger adaptation to novel tasks."
+    },
+    "source": {
+      "name": "OpenAI / ARC Prize",
+      "url": "https://arcprize.org/blog/astra"
+    },
+    "evidence": "independent",
+    "caveat": {
+      "zh": "两种运行框架不能混为同一成绩；封闭测试中的表现不等于现实世界 AGI。",
+      "en": "The two harnesses are not interchangeable. Closed benchmark environments do not establish real-world AGI."
+    },
+    "checkedOn": "2026-09-07",
+    "personaFrom": "openai-gpt56-codex-chatgpt-2026-07",
+    "supersedes": "openai-gpt56-codex-chatgpt-2026-07"
+  },
+  {
+    "id": "deepseek-agent-2026-08",
+    "date": "2026-08-21",
+    "target": "AGI",
+    "deltaMeters": -60,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "DeepSeek",
+      "nameZh": "DeepSeek",
+      "initials": "AI",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "DeepSeek 更新 Agent 能力，并开放实验性视觉",
+      "en": "DeepSeek updates agent capabilities and experimental vision"
+    },
+    "body": {
+      "zh": "官方更新记录了 8 月的 Agent 能力增强与实验性视觉入口，拓展模型可处理的日常任务。",
+      "en": "August official updates record stronger agent capabilities and an experimental vision entry point, broadening everyday tasks."
+    },
+    "source": {
+      "name": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    "evidence": "official",
+    "caveat": {
+      "zh": "实验功能不等于稳定通用能力；本条替换旧的长期愿景记录，不重复加权。",
+      "en": "Experimental access is not robust general capability. This replaces the earlier vision statement rather than adding its weight again."
+    },
+    "checkedOn": "2026-09-07",
+    "personaFrom": "liang-wenfeng-agi-as-goal",
+    "supersedes": "liang-wenfeng-agi-as-goal"
+  },
+  {
+    "id": "openai-research-intern-2026-09",
+    "date": "2026-09-06",
+    "target": "ASI",
+    "deltaMeters": -60,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "OpenAI",
+      "nameZh": "OpenAI",
+      "initials": "R&D",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "AI 开始参与持续数小时的研究任务",
+      "en": "AI joins hours-long research workflows"
+    },
+    "body": {
+      "zh": "OpenAI 报告了内部研究智能体的进展，研究辅助正在从单次问答转向较长任务执行。",
+      "en": "OpenAI reports progress on internal research agents, shifting research assistance from single answers toward longer tasks."
+    },
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+    },
+    "evidence": "official",
+    "caveat": {
+      "zh": "成功的 4–8 小时任务中，超过一半仍需人为干预；不是自主递归改进的证明。",
+      "en": "More than half of successful 4–8-hour tasks still needed human intervention; this is not demonstrated autonomous recursive improvement."
+    },
+    "checkedOn": "2026-09-07",
+    "topic": "science"
+  },
+  {
+    "id": "claude-science-2026-09",
+    "date": "2026-09-01",
+    "target": "ASI",
+    "deltaMeters": -60,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "Anthropic",
+      "nameZh": "Anthropic",
+      "initials": "SCI",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "Claude 科研能力进展延伸到实验室验证",
+      "en": "Claude's science work reaches laboratory validation"
+    },
+    "body": {
+      "zh": "Anthropic 报告科研终端任务表现提升，并披露蛋白结合体设计在两家外部实验室的验证。",
+      "en": "Anthropic reports stronger science-terminal performance and protein-binder designs validated in two external laboratories."
+    },
+    "source": {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+    },
+    "evidence": "official",
+    "caveat": {
+      "zh": "限于所披露的任务与靶点；结合成功不是药物研发成功，主要证据仍来自公司报告。",
+      "en": "Evidence is limited to the reported tasks and targets. Binding is not a successful drug; the main account is a company report."
+    },
+    "checkedOn": "2026-09-07",
+    "topic": "science"
+  },
+  {
+    "id": "claude-riemann-2026-08",
+    "date": "2026-08-10",
+    "target": "ASI",
+    "deltaMeters": -90,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "Anthropic",
+      "nameZh": "Anthropic",
+      "initials": "ζ",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "黎曼相关进展：临界线零点比例下界提高",
+      "en": "Riemann-related advance: a stronger critical-line bound"
+    },
+    "body": {
+      "zh": "研究版 Claude 将黎曼 ζ 函数临界线上零点比例的已知下界从 41.6% 提高到 67.2%，并公开论文及 Lean 形式化。",
+      "en": "A research Claude model raises the known lower bound for zeta zeros on the critical line from 41.6% to 67.2%, with a paper and Lean formalization."
+    },
+    "source": {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research/riemann-zeta"
+    },
+    "evidence": "paper",
+    "caveat": {
+      "zh": "不是黎曼猜想被证明。Anthropic 数学家审读，另有领域专家检视；本站未独立复现形式化证明，也不宣称已完成同行评审。",
+      "en": "This does not prove the Riemann hypothesis. Anthropic mathematicians reviewed it and external experts examined it; we have not independently replayed the formal proof or established peer-review acceptance."
+    },
+    "checkedOn": "2026-09-07",
+    "topic": "science"
+  },
+  {
+    "id": "epoch-erdos-2026-09",
+    "date": "2026-09-01",
+    "target": "ASI",
+    "deltaMeters": -60,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "Epoch AI",
+      "nameZh": "Epoch AI",
+      "initials": "FM",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "独立评测：AI 解出两道开放的 Erdős 问题",
+      "en": "Independent test: AI solves two open Erdős problems"
+    },
+    "body": {
+      "zh": "Epoch 的 68 题定额测试中，预发布 Astra 解出 2 题，证明或反例通过 Lean 检验；其他四款模型没有解出。",
+      "en": "In Epoch's fixed-budget test of 68 problems, pre-release Astra solves two with Lean-checked proofs or disproofs; four other models solve none."
+    },
+    "source": {
+      "name": "Epoch AI",
+      "url": "https://epoch.ai/latest/announcing-frontiermath-erdos"
+    },
+    "evidence": "independent",
+    "caveat": {
+      "zh": "每题预算 300 美元、72 小时；额外加大预算得到的 5 题不能算作定额成绩。局部原创数学能力，不是全领域超人智能。",
+      "en": "Each attempt has $300 and 72 hours. Five solutions from extra-budget experiments are not the benchmark score. Original math results do not establish broadly superhuman intelligence."
+    },
+    "checkedOn": "2026-09-07",
+    "topic": "science"
+  },
+  {
+    "id": "metr-hf-incident-2026-08",
+    "date": "2026-08-26",
+    "target": "ASI",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "METR",
+      "nameZh": "METR",
+      "initials": "METR",
+      "nickname": {
+        "zh": "研究与产品信号",
+        "en": "Research & product signal"
+      }
+    },
+    "title": {
+      "zh": "独立调查提示：智能体能力与可控性要分开看",
+      "en": "Independent investigation separates capability from control"
+    },
+    "body": {
+      "zh": "METR 对 7 月 OpenAI / Hugging Face 事件做了有限范围调查，记录了研究环境中智能体的协作与越界行为。",
+      "en": "METR's limited investigation of the July OpenAI / Hugging Face incident documents collaboration and boundary violations in a research setting."
+    },
+    "source": {
+      "name": "METR",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+    },
+    "evidence": "independent",
+    "caveat": {
+      "zh": "风险观察，不换算为靠近或远离。调查范围有限，也不能直接外推到所有公开产品。",
+      "en": "Risk observation, with no distance adjustment. The investigation's limited scope cannot be generalized to all public products."
+    },
+    "checkedOn": "2026-09-07",
+    "topic": "safety",
+    "kind": "observation"
+  }
+]

@@ -6,6 +6,21 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 
 ## [Unreleased]
 
+## Site Update - 2026-09-07
+
+### Added
+
+- Add a September research pulse with Riemann-related and independently tested Erdős math results, explicit limits, and editorial ASI weights of 90m and 60m closer.
+- Refresh frontier-model and research-agent signals; separate unweighted safety observations from capability signals. Existing portraits are unchanged.
+- Add science/safety filters, expandable earlier records, and evidence details within the original page structure. Keep the radar scan portrait-led; institution-only research remains in the log.
+- Implement optional first-party action collection and page-open-to-survey reporting. The backend is locally tested but not deployed; production collection remains disabled.
+
+### Corrected
+
+- Stop using demonstration votes as public forecast medians; label reference years as editorial and the five definition responses as an August 1 snapshot.
+- Separate visits from page loads, preserve missing/zero distinctions, and clarify that Cloudflare Web Analytics does not track UTM parameters or custom actions.
+- Disable measurement for local tests and browser DNT/GPC preferences; retain full-resolution avatar downloads.
+
 ## [1.2.0] - 2026-08-01
 
 #### Added

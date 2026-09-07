@@ -14,6 +14,7 @@ import os
 import sys
 import urllib.error
 import urllib.request
+import urllib.parse
 from pathlib import Path
 from typing import Any
 
@@ -142,11 +143,23 @@ def gql(token: str, query: str, variables: dict[str, Any]) -> dict[str, Any]:
     return result
 
 
-def visits(row: dict[str, Any] | None) -> int:
+def visits(row: dict[str, Any] | None) -> int | None:
     if not row:
         return 0
     summed = row.get("sum") or {}
-    return int(summed.get("visits") or row.get("count") or 0)
+    value = summed.get("visits")
+    return int(value) if value is not None else None
+
+
+def page_loads(row: dict[str, Any] | None) -> int | None:
+    if not row:
+        return 0
+    value = row.get("count")
+    return int(value) if value is not None else None
+
+
+def metric_text(value: int | None) -> str:
+    return str(value) if value is not None else "暂无数据"
 
 
 def microseconds_to_seconds(value: Any) -> float | None:
@@ -162,7 +175,9 @@ def seconds_text(value: Any) -> str:
     return f"{seconds}s"
 
 
-def pct_change(current: int, previous: int) -> str:
+def pct_change(current: int | None, previous: int | None) -> str:
+    if current is None or previous is None:
+        return "指标缺失，无法比较"
     if previous <= 0:
         return "暂无上周期基线"
     delta = current - previous
@@ -177,7 +192,7 @@ def list_rows(rows: list[dict[str, Any]], label_fn) -> list[str]:
         label = label_fn(row.get("dimensions") or {})
         if not label:
             label = "direct / unknown"
-        output.append(f"- {label}: {visits(row)}")
+        output.append(f"- {label}: {metric_text(visits(row))} 次访问 / {metric_text(page_loads(row))} 次页面加载")
     return output or ["- 暂无数据"]
 
 
@@ -189,8 +204,14 @@ def build_report(data: dict[str, Any], start: dt.datetime, end: dt.datetime) -> 
 
     current = visits((a.get("current") or [None])[0])
     previous = visits((a.get("previous") or [None])[0])
+    current_pages = page_loads((a.get("current") or [None])[0])
+    previous_pages = page_loads((a.get("previous") or [None])[0])
     vitals = ((a.get("vitals") or [{}])[0]).get("quantiles") or {}
     perf = ((a.get("perf") or [{}])[0]).get("quantiles") or {}
+    fcp = vitals.get("firstContentfulPaintP50")
+    if fcp is None:
+        fcp = perf.get("firstContentfulPaintP50")
+    cls = vitals.get("cumulativeLayoutShiftP50")
 
     lines = [
         "# AGI Radar Weekly Analytics",
@@ -199,12 +220,16 @@ def build_report(data: dict[str, Any], start: dt.datetime, end: dt.datetime) -> 
         "",
         "## 总览",
         "",
-        f"- 访问 / 页面加载：{current}",
-        f"- 上一周期变化：{pct_change(current, previous)}",
+        f"- 访问次数（sum.visits）：{metric_text(current)}；环比：{pct_change(current, previous)}",
+        f"- 页面加载（count）：{metric_text(current_pages)}；环比：{pct_change(current_pages, previous_pages)}",
         "",
         "## 统计口径",
         "",
         "- 数据来自 Cloudflare Web Analytics 的 RUM 事件，并已过滤 Cloudflare 标记的 bot。",
+        "- 访问次数不等于独立访客人数，页面加载也不等于真人数量。0 表示未记录到事件，不证明没有人打开网站。",
+        "- 浏览器拦截、脚本失败与隐私设置可能漏报。样本不足时不推断宣传因果。",
+        "- Cloudflare Web Analytics 不支持 UTM 参数或自定义事件；来源域名不等于宣传渠道归因。",
+        "- https://developers.cloudflare.com/web-analytics/faq/",
         "- 它会包含真实用户访问，也会包含我们自己打开普通线上链接时产生的测试访问。",
         "- 使用 /test.html 或带 internal_test=1、test、utm_source=internal_test 参数的链接时，页面不会加载 Cloudflare 统计脚本。",
         "- 直接调用 Cloudflare API、运行本地脚本、打开本地 file:// 或 localhost 页面不会计入访问量。",
@@ -243,22 +268,62 @@ def build_report(data: dict[str, Any], start: dt.datetime, end: dt.datetime) -> 
         "",
         "## 性能",
         "",
-        f"- FCP P50：{seconds_text(vitals.get('firstContentfulPaintP50') or perf.get('firstContentfulPaintP50'))}",
+        f"- FCP P50：{seconds_text(fcp)}",
         f"- LCP P50：{seconds_text(vitals.get('largestContentfulPaintP50'))}",
         f"- TTFB P50：{seconds_text(vitals.get('timeToFirstByteP50'))}",
         f"- INP P50：{seconds_text(vitals.get('interactionToNextPaintP50'))}",
-        f"- CLS P50：{vitals.get('cumulativeLayoutShiftP50')}",
+        f"- CLS P50：{cls if cls is not None else '暂无数据'}",
         f"- Page Load P50：{seconds_text(perf.get('pageLoadTimeP50'))}",
         f"- Page Load P90：{seconds_text(perf.get('pageLoadTimeP90'))}",
         "",
         "## 建议",
         "",
-        "- 为 Twitter / 小红书 / 朋友圈分别使用 UTM 链接，否则大量访问会被归到 direct / unknown。",
+        "- UTM 链接需配合已启用的本站操作采集；仅加参数不会出现在 Cloudflare Web Analytics 周报中。",
         "- 如果微信来源继续增长，优先复查移动端首屏、投票入口和分享卡片文案。",
-        "- 如果 Page Load P90 持续偏高，优先压缩头像原图和首屏图片资源。",
+        "- 性能异常时先优化缩略图与懒加载，保留用户下载的高清头像原图。",
         "- 如果国家 / 地区长期集中在少数地区，推广复盘时不要过度解释小样本。",
     ]
+    lines.extend(funnel_lines(data.get("funnel")))
     return "\n".join(lines)
+
+
+def funnel_lines(funnel: dict | None) -> list[str]:
+    lines = ["", "## 行为与转化路径", ""]
+    if not funnel or "rows" not in funnel:
+        return lines + ["- 本站操作采集尚未配置或本次读取不可用；没有可核验的转化率，不能按 0% 处理。"]
+    lines += ["- 单位：一次页面打开，不是独立用户；同页同类行为只计首次。分母是本期采集到的页面打开。",
+              "- 问卷打开不等于提交成功；下载点击不等于保存成功。问卷完成数须独立核验。"]
+    if not funnel["rows"]:
+        return lines + ["- 本期未采集到行为事件；转化率无有效分母。"]
+    for row in funnel["rows"]:
+        total = row["page_views"]
+        rate = f"{row['survey_open'] / total:.1%}" if total else "暂无有效分母"
+        lines.append(f"- {row['source']} / {row['campaign']}：页面打开 {total}；头像预览 {row['avatar_open']}；来源打开 {row['source_open']}；下载点击 {row['download_click']}；复制成功 {row['copy_success']}；问卷打开 {row['survey_open']}（{rate}）；先看头像再打开问卷 {row['avatar_then_survey']}。")
+    return lines
+
+
+def load_funnel(env: dict[str, str], start: dt.datetime, end: dt.datetime) -> dict | None:
+    endpoint = env.get("RADAR_ACTIONS_REPORT_URL")
+    token = env.get("RADAR_ACTIONS_REPORT_TOKEN")
+    if not endpoint or not token:
+        return None
+    parsed = urllib.parse.urlsplit(endpoint)
+    if parsed.scheme != "https" or parsed.username or parsed.password or parsed.path != "/report":
+        return None
+
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            return None
+
+    query = urllib.parse.urlencode({"start": start.isoformat(), "end": end.isoformat()})
+    url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, query, ""))
+    request = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+    try:
+        with urllib.request.build_opener(NoRedirect).open(request, timeout=15) as response:
+            data = json.load(response)
+        return data if data.get("unit") == "page_view_not_unique_person" else None
+    except (urllib.error.URLError, ValueError, TimeoutError):
+        return None
 
 
 def parse_args() -> argparse.Namespace:
@@ -299,6 +364,7 @@ def main() -> int:
         "prevStart": prev_start.isoformat().replace("+00:00", "Z"),
     }
     result = gql(env["CLOUDFLARE_API_TOKEN"], QUERY, variables)
+    result["funnel"] = load_funnel(env, start, end)
     if args.json:
         output = json.dumps({"range": variables, "result": result}, ensure_ascii=False, indent=2)
     else:

@@ -28,11 +28,13 @@
       (() => {
         const params = new URLSearchParams(window.location.search);
         const isInternalTest =
+          !["https:", "http:"].includes(location.protocol) ||
+          ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) ||
           params.has("test") ||
           params.get("internal_test") === "1" ||
           params.get("utm_source") === "internal_test";
 
-        if (isInternalTest) {
+        if (isInternalTest || navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true || params.get("analytics") === "off") {
           document.documentElement.dataset.analytics = "off";
           document.addEventListener("DOMContentLoaded", () => {
             const badge = document.createElement("div");
@@ -51,7 +53,8 @@
       })();
     </script>
     <!-- End Cloudflare Web Analytics -->
-    <link rel="stylesheet" href="./styles.css?v=20260610-avatar-preview" />
+    <link rel="stylesheet" href="./styles.css?v=20260907-research" />
+    <script type="module" src="./analytics.js?v=20260907"></script>
   </head>
   <body>
     <header class="topbar" aria-label="Site header">
@@ -143,7 +146,7 @@
             </div>
             <div>
               <dt data-i18n="publicLabelShort">Public take</dt>
-              <dd id="agi-public">2028</dd>
+              <dd id="agi-public">—</dd>
             </div>
           </dl>
           <a class="radar-vote-link" href="#pulse" data-i18n="radarVoteCta">Add your forecast</a>
@@ -187,7 +190,7 @@
             </div>
             <div>
               <dt data-i18n="publicLabelShort">Public take</dt>
-              <dd id="asi-public">2033</dd>
+              <dd id="asi-public">—</dd>
             </div>
           </dl>
           <a class="radar-vote-link" href="#pulse" data-i18n="radarVoteCta">Add your forecast</a>
@@ -200,6 +203,7 @@
         <p class="radar-unit-note" data-i18n="radarUnitNote">
           Radar meters show relative signal weight, not physical distance or a precise time calculation.
         </p>
+        <details class="method-note"><summary data-i18n="methodologyTitle">What the numbers mean</summary><p data-i18n="methodologyCopy"></p></details>
       </section>
 
       <section class="definitions-section" id="definitions" aria-labelledby="definitions-title">
@@ -239,6 +243,11 @@
         <div class="section-heading">
           <p class="eyebrow" data-i18n="signalsEyebrow">Radar notes</p>
           <h2 data-i18n="signalsTitle">What changed the distance?</h2>
+        </div>
+        <div class="signal-filters" role="group" aria-label="Signal topics">
+          <button type="button" data-signal-filter="all" aria-pressed="true" data-i18n="filterAll">All signals</button>
+          <button type="button" data-signal-filter="science" aria-pressed="false" data-i18n="filterScience">Science & math</button>
+          <button type="button" data-signal-filter="safety" aria-pressed="false" data-i18n="filterSafety">Safety watch</button>
         </div>
         <div class="signal-list" id="signal-list"></div>
       </section>
@@ -326,6 +335,9 @@
       </section>
     </div>
 
-    <script src="./app.js?v=20260610-avatar-preview"></script>
+    <section class="privacy-note">
+      <details><summary data-i18n="privacyTitle">Measurement & privacy</summary><p data-i18n="privacyCopy"></p><p id="tracking-status"></p></details>
+    </section>
+    <script src="./app.js?v=20260907-research"></script>
   </body>
 </html>

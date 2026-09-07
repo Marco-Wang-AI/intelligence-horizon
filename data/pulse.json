@@ -1,0 +1,7 @@
+{
+  "reviewedOn": "2026-09-07",
+  "nextReview": "2026-09-21",
+  "baseline": { "agi": 2028, "asi": 2032, "kind": "editorial_reference" },
+  "definitionBallot": { "asOf": "2026-08-01", "responses": 5, "source": "user_supplied_wjx_screenshots", "status": "snapshot" },
+  "publicForecast": { "status": "not_collected", "responses": null, "agi": null, "asi": null }
+}

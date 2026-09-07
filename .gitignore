@@ -2,6 +2,10 @@
 screenshots/
 node_modules/
 dist/
+__pycache__/
+.wrangler/
+workers/analytics/wrangler.jsonc
+workers/analytics/.dev.vars
 reports/
 
 # Local reference photos used for avatar generation. Keep them off GitHub.

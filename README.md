@@ -84,6 +84,10 @@ Responses are collected in Wenjuanxing and Google Forms for the first launch. Th
 
 This site uses Cloudflare Web Analytics to understand aggregate traffic, such as page views, visits, referrers, countries, devices, and browsers. The project does not use analytics to identify individual visitors.
 
+Web Analytics does not provide UTM attribution or custom actions. An optional first-party collector is implemented but disabled until a separately approved deployment; see [action measurement](./docs/action-analytics.md). Survey clicks are not completed responses.
+
+The [September research update](./docs/research-pulse-2026-09-07.md) is the September 7, 2026 site update. `data/pulse.json` records editorial reference years and the dated five-response definition ballot. Demonstration votes are not displayed as public forecasts; verified forecast-year results are currently unavailable.
+
 ## GitHub Participation
 
 This repo includes issue templates for:

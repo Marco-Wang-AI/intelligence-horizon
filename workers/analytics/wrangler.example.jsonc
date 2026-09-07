@@ -1,0 +1,9 @@
+{
+  "name": "agi-radar-actions",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-09-01",
+  "vars": { "ALLOWED_ORIGINS": "https://marco-wang-ai.github.io" },
+  "d1_databases": [{ "binding": "DB", "database_name": "agi-radar-actions", "database_id": "REPLACE_AFTER_APPROVAL" }],
+  "triggers": { "crons": ["0 4 * * *"] },
+  "observability": { "enabled": false }
+}

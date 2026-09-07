@@ -1,5 +1,22 @@
 const copy = {
   en: {
+    observation: "Risk watch · unweighted",
+    evidenceBoundary: "Evidence & limits",
+    checkedOn: "Source checked",
+    editorialConfidence: "Editorial confidence:",
+    emptySignals: "No matching signals in this view.",
+    showMore: "Earlier signals",
+    showLess: "Collapse earlier signals",
+    filterAll: "All signals",
+    filterScience: "Science & math",
+    filterSafety: "Safety watch",
+    methodologyTitle: "What the numbers mean",
+    methodologyCopy: "Reference years are editorial anchors. Radar meters are non-additive judgments, not probabilities or days gained. Different results from the same model may overlap. Paper availability, independent testing and expert forecasts are different kinds of evidence.",
+    unavailable: "Data unavailable",
+    privacyTitle: "Measurement & privacy",
+    privacyCopy: "Cloudflare measures traffic and performance. An optional first-party collector records coarse campaign sources and actions without names, photos, cookies or a persistent visitor ID. Survey opens and download clicks do not prove completion. DNT, GPC and internal test links disable measurement.",
+    trackingOff: "First-party action collection is not enabled on this build.",
+    trackingOn: "First-party action collection is configured; delivery may be blocked by browser privacy settings.",
     navDefinitions: "Definitions",
     navFiction: "Fiction",
     navSignals: "Radar Log",
@@ -11,30 +28,30 @@ const copy = {
       "A lighthearted radar for the question everyone keeps asking: are we almost there?",
     voteCta: "Add your forecast",
     signalsCta: "See what changed",
-    updateCadence: "Updated every two weeks",
+    updateCadence: "Biweekly review target",
     currentIssueLabel: "Current pulse",
-    currentIssueDate: "August 1, 2026",
-    nextIssueLabel: "Next pulse",
-    nextIssueDate: "August 15, 2026",
+    currentIssueDate: "September 7, 2026",
+    nextIssueLabel: "Next review target",
+    nextIssueDate: "September 21, 2026",
     agiLabel: "AGI radar",
     agiExpansion: "General artificial intelligence",
     asiExpansion: "Artificial superintelligence",
-    expertLabel: "Expert forecast",
-    publicLabelShort: "Public take",
+    expertLabel: "Radar reference",
+    publicLabelShort: "Survey median",
     agiRadarHint:
-      "The year at the radar center is the current expert forecast for AGI; the distance below each portrait shows whether that signal pulls the forecast closer or pushes it farther away.",
+      "An editorial reference year, not an expert consensus. Signals indicate direction and strength, not a calculated arrival date.",
     asiRadarHint:
-      "The year at the radar center is the current expert forecast for ASI; the distance below each portrait shows whether that signal pulls the forecast closer or pushes it farther away.",
-    mobileUpdateSummary: "Biweekly · Current: Aug 1 · Next: Aug 15",
+      "Original research is a signal of capability, not proof of broad superintelligence. The reference year is not a probability estimate.",
+    mobileUpdateSummary: "Reviewed Sep 7 · Next target Sep 21",
     radarVoteCta: "Add your forecast",
     clockPositionLabel: "Forecast center",
     clockKeyEarlier: "closer",
     clockKeyLater: "farther",
     radarUnitNote: "Radar meters show relative signal weight, not physical distance or a precise time calculation.",
-    agiNote: "A quick compare: expert forecasts vs. public intuition.",
-    agiMove: "Taken together, recent signals have shifted the AGI forecast a little earlier",
+    agiNote: "Forecast-year responses have not been verified. No sample data is shown.",
+    agiMove: "Reference year unchanged; signal weights are editorial judgments",
     asiLabel: "ASI radar",
-    asiNote: "A wider, more uncertain band for early superintelligence.",
+    asiNote: "The 5 verified responses concern definitions, not arrival-year forecasts.",
     asiMove: "Still high uncertainty",
     definitionsEyebrow: "Definition ballot",
     definitionsTitle: "Same acronym. Very different meanings.",
@@ -48,9 +65,9 @@ const copy = {
     definitionCandidate: "candidate definition",
     definitionSourceShort: "source",
     definitionUpdateNote:
-      "The current definitions are reviewed every two weeks using the vote results; leading candidates may enter the next radar update.",
+      "A small, self-selected ballot informs this project. Its leading definitions are not scientific consensus.",
     definitionResultNote:
-      "First ballot snapshot: 5 valid responses. Elon Musk leads AGI with 2 votes (40%); Dario Amodei leads ASI with 2 votes (40%).",
+      "Definition ballot snapshot: 5 valid responses, checked August 1, 2026. Not a live count.",
     anonymousAuthor: "Anonymous radar watcher",
     fictionEyebrow: "Sci-fi receipts",
     fictionTitle: "Science fiction has its own AI timeline.",
@@ -64,7 +81,7 @@ const copy = {
     pulseTitle: "Pick a year. Add a definition if you feel brave.",
     pulseCopy:
       "Dates are only half the fun. The other half is watching people disagree about what AGI and ASI actually mean.",
-    pulseNote: "The first definition ballot is now live: 5 valid responses so far. Keep voting and the next pulse may move again.",
+    pulseNote: "Published snapshot: 5 definition responses, checked August 1, 2026. Later submissions are not yet included.",
     surveyPanelEyebrow: "Two doors, one radar",
     votesLabel: "votes",
     externalSurveyTitle: "Add your signal",
@@ -91,6 +108,23 @@ const copy = {
     footer: "Receipts, guesses, and a radar that keeps changing.",
   },
   zh: {
+    observation: "风险观察 · 不加权",
+    evidenceBoundary: "证据与边界",
+    checkedOn: "来源复核",
+    editorialConfidence: "编辑置信度：",
+    emptySignals: "此分类暂无信号。",
+    showMore: "查看较早记录",
+    showLess: "收起较早记录",
+    filterAll: "全部信号",
+    filterScience: "科学与数学",
+    filterSafety: "安全观察",
+    methodologyTitle: "这些数字从哪里来",
+    methodologyCopy: "参考年份由项目编辑设定。雷达米是不可累加的相对判断，不是概率或提前天数；同一模型的不同成果可能重叠。公开论文、独立评测与专家观点，是不同类型的证据。",
+    unavailable: "数据暂不可用",
+    privacyTitle: "统计与隐私",
+    privacyCopy: "Cloudflare 统计访问与性能。可选的本站采集仅记录粗粒度宣传来源和操作，不收集姓名、照片、Cookie 或长期访客标识。问卷打开与下载点击不代表已经完成；DNT、GPC 与内部测试链接会关闭统计。",
+    trackingOff: "当前版本尚未启用本站操作采集。",
+    trackingOn: "本站操作采集已配置；浏览器隐私设置可能阻止数据送达。",
     navDefinitions: "定义",
     navFiction: "科幻",
     navSignals: "雷达记录",
@@ -102,28 +136,28 @@ const copy = {
       "一个轻松的小雷达，记录大家都关心的事：AGI / ASI 到底是不是快来了？",
     voteCta: "加入你的预测",
     signalsCta: "看看为什么变了",
-    updateCadence: "每两周更新",
+    updateCadence: "目标双周复核",
     currentIssueLabel: "本期",
-    currentIssueDate: "2026 年 8 月 1 日",
-    nextIssueLabel: "下期",
-    nextIssueDate: "2026 年 8 月 15 日",
+    currentIssueDate: "2026 年 9 月 7 日",
+    nextIssueLabel: "下次计划复核",
+    nextIssueDate: "2026 年 9 月 21 日",
     agiLabel: "AGI 雷达",
     agiExpansion: "通用人工智能",
     asiExpansion: "超级人工智能",
-    expertLabel: "专家预测",
-    publicLabelShort: "大众感受",
-    agiRadarHint: "雷达中心年份，是专家目前预测 AGI 到来的时间；头像下方的距离，表示这条信号让预测更近还是更远。",
-    asiRadarHint: "雷达中心年份，是专家目前预测 ASI 到来的时间；头像下方的距离，表示这条信号让预测更近还是更远。",
-    mobileUpdateSummary: "双周更新 · 本期 8 月 1 日 · 下期 8 月 15 日",
+    expertLabel: "雷达参考年份",
+    publicLabelShort: "问卷年份中位数",
+    agiRadarHint: "中心是项目参考年份，不是专家共识。距离表示信号的相对方向与强度，不换算成到达日期。",
+    asiRadarHint: "原创研究是能力进展，不等于全领域超级智能。中心年份是项目参考，不是概率预测。",
+    mobileUpdateSummary: "复核 9 月 7 日 · 下次计划 9 月 21 日",
     radarVoteCta: "投下你的预测",
     clockPositionLabel: "预测中心",
     clockKeyEarlier: "靠近中心",
     clockKeyLater: "远离中心",
     radarUnitNote: "这里的“米”只表示信号影响的相对大小，不是物理距离，也不是精确的时间计算。",
-    agiNote: "一边看专家预测，一边看大众感受。",
-    agiMove: "综合近期信号，AGI 的预测时间又提前了一点",
+    agiNote: "年份问卷尚未核验汇总；此处不再展示演示样本。",
+    agiMove: "参考年份暂不调整；信号距离属于编辑判断",
     asiLabel: "ASI 雷达",
-    asiNote: "超级智能更难判断，所以这里的不确定性更高。",
+    asiNote: "已核验的 5 份回答是定义投票，不是年份预测样本。",
     asiMove: "不确定性仍然很高",
     definitionsEyebrow: "定义投票",
     definitionsTitle: "同一个缩写，大家说的可能不是同一件事。",
@@ -134,9 +168,9 @@ const copy = {
     definitionSource: "参考来源",
     definitionCandidate: "候选定义",
     definitionSourceShort: "来源",
-    definitionUpdateNote: "当前定义每两周根据投票更新；排名靠前的候选，会进入下一期小雷达。",
+    definitionUpdateNote: "这是一份小样本、自愿参与的定义投票。领先候选供项目参考，不代表科学共识。",
     definitionResultNote:
-      "首期投票快照：共 5 份有效回答。AGI 当前领先为埃隆·马斯克（2 票，40%）；ASI 当前领先为达里奥·阿莫迪（2 票，40%）。",
+      "定义投票快照：5 份有效回答，核验于 2026 年 8 月 1 日。不是实时票数。",
     anonymousAuthor: "匿名雷达员",
     fictionEyebrow: "科幻彩蛋",
     fictionTitle: "科幻作品，也有自己的 AI 时间表。",
@@ -149,7 +183,7 @@ const copy = {
     pulseTitle: "选一个年份，也可以顺手写一句定义。",
     pulseCopy:
       "只猜时间还不够好玩。AGI、ASI 到底算什么，每个人心里的答案可能都不一样。",
-    pulseNote: "首期定义投票已经更新，目前共 5 份有效回答。欢迎继续投票，下一期结果还会变化。",
+    pulseNote: "已发布快照：5 份定义回答，核验于 2026 年 8 月 1 日；后续提交尚未纳入。",
     surveyPanelEyebrow: "两个入口，同一只雷达",
     votesLabel: "票",
     externalSurveyTitle: "加入你的信号",
@@ -182,65 +216,15 @@ const surveyLinks = {
   en: "https://docs.google.com/forms/d/e/1FAIpQLSf48UgkCA7uS5o5hlcC6yK3vB64CC4yPRqEmS7FGbDEDmaMtA/viewform",
 };
 
-let language = "en";
+let language = new URLSearchParams(location.search).get("lang") === "zh" ? "zh" : "en";
 let events = [];
-let starterVotes = [];
+let pulse = null;
+let signalFilter = "all";
+const expandedSignals = new Set();
 let starterDefinitions = { agi: [], asi: [] };
 let fictionTimeline = [];
 const radarAutoTimers = new Map();
 const radarAutoDelays = new Map();
-
-const fallbackEvents = [
-  {
-    id: "fallback-signal",
-    date: "2026-05",
-    target: "AGI",
-    deltaMeters: -90,
-    confidence: { en: "medium", zh: "中" },
-    title: {
-      en: "DeepMind leadership says society has only a few years to prepare",
-      zh: "DeepMind 负责人称社会只剩几年准备时间",
-    },
-    body: {
-      en: "A frontier-lab leader frames AGI as something to prepare for soon, not someday.",
-      zh: "前沿实验室负责人把 AGI 说成了需要尽快准备的事，而不是很遥远的概念。",
-    },
-  },
-];
-
-const fallbackStarterVotes = [
-  { agi: 2027, asi: 2030, work: 2028, field: "ai" },
-  { agi: 2028, asi: 2031, work: 2029, field: "ai" },
-  { agi: 2029, asi: 2033, work: 2029, field: "design" },
-];
-
-const fallbackDefinitions = {
-  agi: [
-    {
-      text: {
-        en: "AGI is reached when AI becomes smarter than the smartest individual human.",
-        zh: "当 AI 比最聪明的单个人类更聪明时，就达到了 AGI。",
-      },
-      author: { en: "Elon Musk", zh: "埃隆·马斯克" },
-      source: {
-        name: "Ars Technica interview coverage",
-        url: "https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/",
-      },
-      votes: 2,
-    },
-  ],
-  asi: [
-    {
-      text: {
-        en: "Powerful AI is like a country of Nobel-level geniuses in a datacenter, working autonomously and much faster than humans.",
-        zh: "强大 AI 就像“数据中心里的天才之国”：达到诺奖级水平，能自主工作，并远快于人类。",
-      },
-      author: { en: "Dario Amodei", zh: "达里奥·阿莫迪" },
-      source: { name: "Machines of Loving Grace", url: "https://www.darioamodei.com/essay/machines-of-loving-grace" },
-      votes: 2,
-    },
-  ],
-};
 
 const fallbackFictionTimeline = [
   {
@@ -256,20 +240,6 @@ const fallbackFictionTimeline = [
     },
   },
 ];
-
-function median(values) {
-  const sorted = values.filter(Number.isFinite).sort((a, b) => a - b);
-  if (!sorted.length) return 0;
-  const mid = Math.floor(sorted.length / 2);
-  return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
-}
-
-function numericAnswers(votes, key) {
-  return votes
-    .map((vote) => vote[key])
-    .filter((value) => value !== null && value !== undefined && value !== "")
-    .map(Number);
-}
 
 function formatYear(value) {
   return String(Math.round(Number(value)));
@@ -289,6 +259,7 @@ function absoluteUrl(path) {
 }
 
 function formatDelta(meters) {
+  if (!Number.isFinite(meters) || meters === 0) return copy[language].observation;
   if (language === "zh") {
     const distance = `${Math.abs(meters)} 米`;
     return meters > 0 ? `远离 ${distance}` : `靠近 ${distance}`;
@@ -307,17 +278,13 @@ function eventTimeValue(event) {
   const parts = String(event.date).split("-").map(Number);
   const year = Number.isFinite(parts[0]) ? parts[0] : 0;
   const month = Number.isFinite(parts[1]) ? parts[1] : 12;
-  return year * 100 + month;
+  return year * 10000 + month * 100 + (parts[2] || 1);
 }
 
 function sortedEvents() {
   return events
     .slice()
     .sort((a, b) => eventTimeValue(b) - eventTimeValue(a) || Math.abs(b.deltaMeters) - Math.abs(a.deltaMeters));
-}
-
-async function allVotes() {
-  return starterVotes;
 }
 
 async function fetchJson(path, fallback) {
@@ -332,14 +299,21 @@ async function fetchJson(path, fallback) {
 }
 
 async function loadData() {
-  const [loadedEvents, loadedVotes, loadedDefinitions, loadedFictionTimeline] = await Promise.all([
-    fetchJson("./data/events.json", fallbackEvents),
-    fetchJson("./data/starter-votes.json", fallbackStarterVotes),
-    fetchJson("./data/definitions.json", fallbackDefinitions),
+  const [loadedEvents, recent, loadedPulse, loadedDefinitions, loadedFictionTimeline] = await Promise.all([
+    fetchJson("./data/events.json", []),
+    fetchJson("./data/recent-signals.json", []),
+    fetchJson("./data/pulse.json", null),
+    fetchJson("./data/definitions.json", { agi: [], asi: [] }),
     fetchJson("./data/fiction-timeline.json", fallbackFictionTimeline),
   ]);
-  events = loadedEvents;
-  starterVotes = loadedVotes;
+  const replaced = new Set(recent.map((item) => item.supersedes).filter(Boolean));
+  events = [...recent.map((item) => ({
+    ...item,
+    persona: item.personaFrom
+      ? loadedEvents.find((old) => old.id === item.personaFrom)?.persona || item.persona
+      : item.persona,
+  })), ...loadedEvents.filter((item) => !replaced.has(item.id))];
+  pulse = loadedPulse;
   starterDefinitions = loadedDefinitions;
   fictionTimeline = loadedFictionTimeline;
 }
@@ -364,6 +338,7 @@ async function renderLanguage() {
   renderClockBeads();
   renderSignals();
   await renderDefinitions();
+  renderPulse();
   renderFictionTimeline();
   await updateVotes();
 }
@@ -387,13 +362,14 @@ function renderSurveyLinks() {
 
 function renderSignals() {
   const list = document.querySelector("#signal-list");
-  const sorted = sortedEvents();
+  const sorted = sortedEvents().filter((item) => signalFilter === "all" || item.topic === signalFilter);
+  document.querySelectorAll("[data-signal-filter]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.signalFilter === signalFilter));
+  });
   const counts = {
     AGI: sorted.filter((item) => item.target === "AGI").length,
     ASI: sorted.filter((item) => item.target === "ASI").length,
   };
-  const maxCount = Math.max(counts.AGI, counts.ASI);
-  const submitSignalUrl = "https://github.com/Marco-Wang-AI/intelligence-horizon/issues/new?template=signal-proposal.yml";
   const renderSignalCard = (item) => {
       const persona = item.persona || {};
       const sourceUrl = item.source?.url ? escapeHtml(item.source.url) : "";
@@ -415,7 +391,7 @@ function renderSignals() {
             <img src="${escapeHtml(persona.image)}" alt="" loading="lazy" />
             <span>${escapeHtml(persona.initials || item.target)}</span>
           </button>`
-        : `<div class="signal-avatar ${persona.tone || ""} avatar-${persona.avatar || "default"}" aria-hidden="true">
+        : `<div class="signal-avatar institution-mark ${persona.tone || ""}" aria-hidden="true">
             <span>${escapeHtml(persona.initials || item.target)}</span>
           </div>`;
       const content = `
@@ -429,44 +405,80 @@ function renderSignals() {
             }
             <strong>${escapeHtml(item.title[language])}</strong>
             <p>${escapeHtml(item.body[language])}</p>
+            <span class="evidence-label">${escapeHtml(evidenceLabel(item))}</span>
+            ${item.caveat ? `<details class="signal-evidence"><summary>${copy[language].evidenceBoundary}</summary><p>${escapeHtml(item.caveat[language])}</p><small>${copy[language].checkedOn} ${item.checkedOn}</small></details>` : ""}
             <div class="signal-meta">
               <span class="pill">${escapeHtml(item.target)}</span>
-              <span class="pill">${escapeHtml(item.confidence[language])}</span>
+              <span class="pill">${copy[language].editorialConfidence} ${escapeHtml(item.confidence[language])}</span>
               ${sourceUrl ? `<span class="signal-source">${copy[language].signalSourceLabel} · ${sourceName}</span>` : ""}
             </div>
           </div>
           <span class="pill delta ${item.deltaMeters > 0 ? "farther" : ""}">${formatDelta(item.deltaMeters)}</span>
       `;
       return sourceUrl
-        ? `<article class="signal-card signal-card-linked">${content}<a class="signal-card-source" href="${sourceUrl}" target="_blank" rel="noreferrer" aria-label="${escapeHtml(item.title[language])} · ${copy[language].signalSourceLabel}: ${sourceName}"></a></article>`
+        ? `<article id="${item.id}" data-signal-id="${item.id}" class="signal-card signal-card-linked ${item.kind === "observation" ? "observation" : ""}">${content}<a class="signal-card-source" href="${sourceUrl}" target="_blank" rel="noreferrer" aria-label="${escapeHtml(item.title[language])} · ${copy[language].signalSourceLabel}: ${sourceName}"></a></article>`
         : `<article class="signal-card">${content}</article>`;
   };
 
-  list.innerHTML = ["AGI", "ASI"]
+  list.innerHTML = ["AGI", "ASI"].filter((target) => signalFilter === "all" || counts[target] > 0)
     .map((target) => {
       const label = target === "AGI" ? copy[language].agiSignalsLabel : copy[language].asiSignalsLabel;
-      const cards = sorted
-        .filter((item) => item.target === target)
+      const items = sorted.filter((item) => item.target === target);
+      const cards = (expandedSignals.has(target) ? items : items.slice(0, 4))
         .map(renderSignalCard)
         .join("");
-      const backfill =
-        counts[target] < maxCount
-          ? `<a class="signal-balance-card" href="${submitSignalUrl}" target="_blank" rel="noreferrer">
-              <strong>${copy[language].signalSubmitTitle}</strong>
-              <p>${copy[language].signalSubmitCopy}</p>
-              <span>${copy[language].signalSubmitCta}</span>
-            </a>`
-          : "";
       return `
         <section class="signal-column" aria-label="${label}">
           <div class="signal-column-heading">
             <strong>${label}</strong>
           </div>
-          <div class="signal-column-list">${cards}${backfill}</div>
+          <div class="signal-column-list">${cards || `<p class="empty-signals">${copy[language].emptySignals}</p>`}
+          ${items.length > 4 ? `<button class="signal-more" type="button" data-show-signals="${target}">${expandedSignals.has(target) ? copy[language].showLess : `${copy[language].showMore} (${items.length - 4})`}</button>` : ""}</div>
         </section>
       `;
     })
     .join("");
+  if (!list.innerHTML) list.innerHTML = `<p class="empty-signals">${copy[language].emptySignals}</p>`;
+}
+
+function evidenceLabel(item) {
+  const labels = {
+    independent: { zh: "独立评测 / 调查", en: "Independent evaluation / investigation" },
+    official: { zh: "官方披露", en: "Company report" },
+    paper: { zh: "公开论文与形式化", en: "Paper & formalization" },
+    opinion: { zh: "专家观点", en: "Expert view" },
+    report: { zh: "公开报道", en: "Published report" },
+  };
+  const kind = item.evidence || (/prediction|caution|warning|agency|acceleration/.test(item.category) ? "opinion" : "report");
+  return (labels[kind] || labels.report)[language];
+}
+
+function renderPulse() {
+  const formatDate = (value) => new Intl.DateTimeFormat(language === "zh" ? "zh-CN" : "en", { dateStyle: "medium", timeZone: "UTC" }).format(new Date(`${value}T00:00:00Z`));
+  [["currentIssueDate", pulse?.reviewedOn], ["nextIssueDate", pulse?.nextReview]].forEach(([key, value]) => {
+    const node = document.querySelector(`[data-i18n="${key}"]`);
+    node.textContent = value ? formatDate(value) : copy[language].unavailable;
+    if (value) node.dateTime = value;
+  });
+  document.querySelector('[data-i18n="mobileUpdateSummary"]').textContent = pulse?.reviewedOn && pulse?.nextReview
+    ? language === "zh" ? `复核 ${pulse.reviewedOn.slice(5)} · 下次计划 ${pulse.nextReview.slice(5)}` : `Reviewed ${pulse.reviewedOn.slice(5)} · Next target ${pulse.nextReview.slice(5)}`
+    : copy[language].unavailable;
+  const ballot = pulse?.definitionBallot;
+  const totals = ["agi", "asi"].map((key) => starterDefinitions[key].reduce((sum, item) => sum + item.votes, 0));
+  const verified = ballot?.status === "snapshot" && totals.every((total) => total === ballot.responses);
+  const ballotText = verified
+    ? language === "zh" ? `定义投票快照：${ballot.responses} 份有效回答，核验于 ${formatDate(ballot.asOf)}。不是实时票数，也不代表大众整体意见。`
+      : `Definition ballot snapshot: ${ballot.responses} valid responses, checked ${formatDate(ballot.asOf)}. Not live or representative of the public.`
+    : copy[language].unavailable;
+  document.querySelector('[data-i18n="definitionResultNote"]').textContent = ballotText;
+  document.querySelector('[data-i18n="pulseNote"]').textContent = ballotText;
+  if (!verified) document.querySelectorAll('.definition-meta small').forEach((node) => { node.textContent = copy[language].unavailable; });
+  ["agi", "asi"].forEach((target) => {
+    const year = pulse?.baseline?.[target];
+    document.querySelector(`#${target}-date`).textContent = year || "—";
+    document.querySelector(`#${target}-expert`).textContent = year || "—";
+  });
+  document.querySelector("#tracking-status").textContent = window.radarAnalytics?.enabled ? copy[language].trackingOn : copy[language].trackingOff;
 }
 
 function clockEventMarkup(item) {
@@ -482,17 +494,14 @@ function clockEventMarkup(item) {
 }
 
 function radarEventsForTarget(target) {
-  const targetEvents = sortedEvents().filter((item) => item.target === target && item.date !== "Always");
-  const featured = targetEvents.slice(0, 4);
-  if (target === "AGI") {
-    const yangIndex = featured.findIndex((item) => item.id === "yang-zhilin-kimi-k3-2026-07");
-    const liang = targetEvents.find((item) => item.id === "liang-wenfeng-agi-as-goal");
-    const alreadyFeatured = featured.some((item) => item.id === "liang-wenfeng-agi-as-goal");
-    if (yangIndex !== -1 && liang && !alreadyFeatured) {
-      featured[yangIndex] = liang;
-    }
-  }
-  return featured;
+  // The radar is portrait-led; institution-only research remains in the log.
+  const seenPortraits = new Set();
+  return sortedEvents().filter((item) => {
+    if (item.target !== target || item.date === "Always" || item.kind === "observation" || !item.persona?.image) return false;
+    if (seenPortraits.has(item.persona.image)) return false;
+    seenPortraits.add(item.persona.image);
+    return true;
+  }).slice(0, 4);
 }
 
 function renderClockBeads() {
@@ -664,18 +673,19 @@ async function renderDefinitions() {
 }
 
 async function updateVotes() {
-  const votes = await allVotes();
-  const agiMedian = median(numericAnswers(votes, "agi"));
-  const asiMedian = median(numericAnswers(votes, "asi"));
-  document.querySelector("#agi-public").textContent = formatYear(agiMedian);
-  document.querySelector("#asi-public").textContent = formatYear(asiMedian);
+  ["agi", "asi"].forEach((target) => {
+    const forecast = pulse?.publicForecast;
+    const verified = forecast?.status === "verified" && forecast.responses > 0 && Number.isFinite(forecast[target]);
+    document.querySelector(`#${target}-public`).textContent = verified ? formatYear(forecast[target]) : "—";
+  });
 }
 
 function closeAvatarLightbox() {
   const lightbox = document.querySelector("#avatar-lightbox");
-  if (!lightbox) return;
+  if (!lightbox || lightbox.hidden) return;
   lightbox.hidden = true;
   document.body.classList.remove("modal-open");
+  avatarReturnFocus?.focus();
 }
 
 async function copyTextToClipboard(text) {
@@ -706,7 +716,9 @@ async function copyTextToClipboard(text) {
   }
 }
 
+let avatarReturnFocus = null;
 function openAvatarLightbox(trigger) {
+  avatarReturnFocus = trigger;
   const lightbox = document.querySelector("#avatar-lightbox");
   const image = document.querySelector("#avatar-lightbox-image");
   const title = document.querySelector("#avatar-lightbox-title");
@@ -730,6 +742,7 @@ function openAvatarLightbox(trigger) {
   lightbox.hidden = false;
   document.body.classList.add("modal-open");
   closeButton?.focus();
+  window.radarAnalytics?.track("avatar_open");
 }
 
 function setupAvatarLightbox() {
@@ -754,6 +767,7 @@ function setupAvatarLightbox() {
       if (!image?.src) return;
       const copied = await copyTextToClipboard(image.src);
       if (copied) {
+        window.radarAnalytics?.track("avatar_copy_success");
         copyButton.textContent = copy[language].avatarCopied;
         window.setTimeout(() => {
           copyButton.textContent = copy[language].avatarCopyLink;
@@ -766,6 +780,13 @@ function setupAvatarLightbox() {
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeAvatarLightbox();
+    const lightbox = document.querySelector("#avatar-lightbox");
+    if (event.key === "Tab" && lightbox && !lightbox.hidden) {
+      const controls = [...lightbox.querySelectorAll('button, a[href]')].filter((node) => node.getClientRects().length);
+      const first = controls[0], last = controls.at(-1);
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+    }
   });
 }
 
@@ -785,7 +806,24 @@ document.querySelector(".dashboard").addEventListener("click", (event) => {
   if (!beadList) return;
   beadList.dataset.manualHoldUntil = String(Date.now() + 6000);
   setActiveRadarEvent(target, eventId);
+  window.radarAnalytics?.track("radar_select");
 });
 
 setupAvatarLightbox();
+document.addEventListener("click", (event) => {
+  const filter = event.target.closest("[data-signal-filter]");
+  if (filter) { signalFilter = filter.dataset.signalFilter; expandedSignals.clear(); renderSignals(); }
+  const more = event.target.closest("[data-show-signals]");
+  if (more) {
+    const target = more.dataset.showSignals;
+    expandedSignals.has(target) ? expandedSignals.delete(target) : expandedSignals.add(target);
+    renderSignals();
+    document.querySelector(`[data-show-signals="${target}"]`)?.focus({ preventScroll: true });
+  }
+  if (event.target.closest("[data-survey]")) window.radarAnalytics?.track("survey_open");
+  if (event.target.closest(".signal-card-source, .clock-event-link, a.definition-entry")) window.radarAnalytics?.track("source_open");
+  if (event.target.closest("#avatar-download")) window.radarAnalytics?.track("avatar_download_click");
+  if (event.target.closest('a[href="#pulse"]')) window.radarAnalytics?.track("vote_cta");
+});
+document.addEventListener("radar-analytics-ready", () => { if (pulse) renderPulse(); });
 loadData().then(renderLanguage);
