@@ -17,9 +17,9 @@ Use a small merge script and a GitHub Actions schedule:
 2. Let Google Forms write responses into Google Sheets.
 3. Publish or export the Google Sheet as CSV.
 4. Merge both CSV files into website JSON.
-5. Commit the updated JSON back to the repo.
+5. Review the merged data and commit the approved update.
 
-This can run weekly or every two weeks.
+The proposed import would run on the first of each month, alongside editorial signal collection.
 
 The only tricky part is Wenjuanxing automation. Wenjuanxing now has official AI / automation tooling around OpenAPI, including CLI, MCP Server, and a TypeScript SDK, with API Key based access. Its public help center also documents manual raw-response export from the management backend.
 

@@ -45,7 +45,9 @@ test("collector persists actions, authenticates reports and preserves funnel mea
   assert.equal((await collect(env, payload(), "https://evil.test")).status, 403);
   assert.equal((await collect(env, { ...payload(), event: "survey_completed" })).status, 400);
   assert.equal((await worker.fetch(new Request("https://collector.test/report"), env)).status, 401);
-  const report = await worker.fetch(new Request("https://collector.test/report", { headers: { Authorization: "Bearer local-test-only" } }), env).then((r) => r.json());
+  // The reports use an exclusive end, including when events share a millisecond.
+  const end = new Date(Date.now() + 1).toISOString();
+  const report = await worker.fetch(new Request(`https://collector.test/report?end=${end}`, { headers: { Authorization: "Bearer local-test-only" } }), env).then((r) => r.json());
   assert.equal(report.rows[0].page_views, 1); assert.equal(report.rows[0].avatar_open, 1); assert.equal(report.rows[0].avatar_then_survey, 1);
   assert.equal(report.surveyCompletion, "unavailable");
   assert.equal((await collect(env, { ...payload(), padding: "x".repeat(2000) })).status, 413);

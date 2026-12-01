@@ -6,6 +6,12 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 
 ## [Unreleased]
 
+## Site Update - 2026-12-01
+
+- December 1 review: the Riemann proof, AI-assisted AI research, open-ended work evaluations, and forced and unforced Navier–Stokes results. Six forecasters appear alongside the evidence.
+- The year-end review is planned for December 30. After that, signals are collected on the first of each month and published after review.
+- Split the radar log into “New this issue” and “Past signals.” The definition ballot now has a one-sentence prompt, with the response count and verification date below the results.
+
 ## Site Update - 2026-09-07
 
 ### Added

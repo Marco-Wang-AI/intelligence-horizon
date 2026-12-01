@@ -21,7 +21,7 @@ The tone is intentionally friendly rather than apocalyptic. It is inspired by pu
 - Chinese survey via Wenjuanxing and English survey via Google Forms.
 - Optional one-sentence AGI and ASI definition submissions with opt-in attribution.
 - Community definition leaderboard.
-- A public radar update every two weeks.
+- New signals are collected on the first of each month and published after editorial review. The year-end review is planned for December 30, 2026.
 
 ## UI Concepts
 
@@ -104,7 +104,7 @@ Pull requests also have a short checklist so contributors remember sources, bili
 - Translate copy.
 - Improve the public-vote questions.
 - Add a backend for public vote collection.
-- Add weekly update posts.
+- Contribute to the monthly update.
 
 ## Launch Copy
 

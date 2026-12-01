@@ -27,7 +27,7 @@ Later automation:
 1. Open the linked Google Sheet.
 2. Use **File -> Share -> Publish to web** if you want a published CSV source.
 3. Send Codex the published CSV/export link.
-4. Codex can then add a GitHub Actions job to refresh public stats every two weeks.
+4. An optional GitHub Actions job could prepare the monthly survey totals on the 1st for editorial review before publication.
 
 Official help:
 

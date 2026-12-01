@@ -1,5 +1,459 @@
 [
   {
+    "id": "claude-riemann-2026-11",
+    "date": "2026-11-20",
+    "target": "ASI",
+    "deltaMeters": -120,
+    "confidence": {
+      "zh": "高",
+      "en": "high"
+    },
+    "persona": {
+      "name": "Lean FRO / Mathlib",
+      "nameZh": "Lean FRO / Mathlib",
+      "initials": "ζ",
+      "nickname": {
+        "zh": "形式化证明复核",
+        "en": "Formal proof verification"
+      }
+    },
+    "title": {
+      "zh": "数学家与 Claude 给出黎曼猜想的完整证明",
+      "en": "Mathematician and Claude produce a full proof of the Riemann hypothesis"
+    },
+    "body": {
+      "zh": "Levent Alpöge 引导研究路线，Claude 提出关键步骤。11 月 21 日，Lean 与 Mathlib 团队独立确认，形式化证明确实覆盖经典猜想的全部非平凡零点。",
+      "en": "Levent Alpöge guided the research and credits Claude with key steps. On November 21, the Lean and Mathlib teams independently verified that the proof covers all nontrivial zeros in the classical conjecture."
+    },
+    "source": {
+      "name": "Lean FRO / Mathlib",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+    },
+    "sources": [
+      {
+        "name": "Levent Alpöge",
+        "url": "https://alpo.ge/remark.pdf"
+      },
+      {
+        "name": "Andrew Sutherland · MIT",
+        "url": "https://math.mit.edu/~drew/grh/"
+      },
+      {
+        "name": "Clay Mathematics Institute",
+        "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+      }
+    ],
+    "evidence": "independent",
+    "caveat": {
+      "zh": "8 月的结果把临界线上零点比例的下界推至 67.2%。11 月的新证明与 Mathlib 已有命题一致，多个独立检查器均通过。数学界仍在梳理论证思路，Clay 官网仍将该题标为 Active。",
+      "en": "August’s result raised the lower bound for zeros on the critical line to 67.2%. The new proof matches Mathlib’s existing statement and passed independent proof checkers. Mathematicians are still unpacking the argument. Clay lists the problem as active."
+    },
+    "checkedOn": "2026-12-01",
+    "supersedes": "claude-riemann-2026-08",
+    "topic": "science"
+  },
+  {
+    "id": "ai-research-acceleration-2026-11",
+    "date": "2026-11-18",
+    "target": "ASI",
+    "deltaMeters": -90,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "METR / OpenAI",
+      "nameZh": "METR / OpenAI",
+      "initials": "R&D",
+      "nickname": {
+        "zh": "模型研发",
+        "en": "Model development"
+      }
+    },
+    "title": {
+      "zh": "AI 开始加快下一代模型的研发",
+      "en": "AI is helping accelerate work on the next generation of models"
+    },
+    "body": {
+      "zh": "METR 驻场评估认为，Anthropic 模型在定义明确的任务上的能力进步速度可能已翻倍。OpenAI 报告，智能体独立完成原需研究员 4–8 小时任务的比例从 3 月的 13% 升至 10 月的 35%。",
+      "en": "METR estimates that Anthropic’s models are improving about twice as fast on well-specified tasks. At OpenAI, agents completed 35% of delegated 4–8-hour research tasks without intervention in October, up from 13% in March."
+    },
+    "source": {
+      "name": "METR",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      }
+    ],
+    "evidence": "independent",
+    "caveat": {
+      "zh": "METR 的 11 月 5 日报告以 2024 年 3 月至 2025 年 10 月为基线。AI 对加速贡献多大仍有不确定性，部分内部证据未公开。OpenAI 的工时是估计值，各月交给模型的任务也有变化。",
+      "en": "METR’s November 5 assessment compares progress with March 2024 to October 2025. AI’s share of the speedup is uncertain and some internal evidence is withheld. OpenAI estimates human task duration and the mix of work delegated changes over time."
+    },
+    "checkedOn": "2026-12-01",
+    "supersedes": "openai-research-intern-2026-09",
+    "topic": "science"
+  },
+  {
+    "id": "epoch-metr-real-work-2026-11",
+    "date": "2026-11-20",
+    "target": "AGI",
+    "deltaMeters": 0,
+    "kind": "observation",
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "Epoch AI / METR",
+      "nameZh": "Epoch AI / METR",
+      "initials": "E/M",
+      "nickname": {
+        "zh": "真实工作评测",
+        "en": "Real-work evaluations"
+      }
+    },
+    "title": {
+      "zh": "开放研究任务仍需要人收尾",
+      "en": "Open-ended research tasks still need a human finish"
+    },
+    "body": {
+      "zh": "Epoch 让六款模型做四类日常研究工作，没有一款交出达到员工标准的成品。两款 Claude 的数据中心调研已达到外包研究员水平，交付前仍需编辑。",
+      "en": "Epoch tested six models on four tasks drawn from its own research. No output met its staff standard. Two Claude models matched contractors on data-center research, whose reports usually need editing."
+    },
+    "source": {
+      "name": "Epoch AI",
+      "url": "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work"
+    },
+    "sources": [
+      {
+        "name": "METR",
+        "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+      }
+    ],
+    "evidence": "independent",
+    "caveat": {
+      "zh": "Epoch 的 11 月 17 日评测中，每款模型每题仅试一次。METR 的 11 月 20 日报告显示，在另一组软件与优化任务上，模型成功率达 50% 所对应的人类专家工时约每 3.6 个月翻倍。反馈模糊时，模型的判断仍落后于专家。",
+      "en": "Epoch’s November 17 evaluation used one attempt per model per task. On separate software and optimization tests, METR reported on November 20 that the expert work time corresponding to 50% model success doubles about every 3.6 months. Models showed weaker judgment when feedback was unclear."
+    },
+    "checkedOn": "2026-12-01"
+  },
+  {
+    "id": "navier-stokes-2026-11",
+    "date": "2026-11-20",
+    "target": "ASI",
+    "deltaMeters": -60,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "persona": {
+      "name": "Navier–Stokes",
+      "nameZh": "纳维–斯托克斯方程",
+      "initials": "NS",
+      "nickname": {
+        "zh": "流体力学",
+        "en": "Fluid mechanics"
+      }
+    },
+    "title": {
+      "zh": "三维纳维–斯托克斯方程在光滑外力下出现奇性",
+      "en": "A finite-time singularity in forced 3D Navier–Stokes flow"
+    },
+    "body": {
+      "zh": "9 月 8 日，OpenAI 公布了内部模型构造的反例。三维不可压黏性流体从静止出发，在特定光滑外力作用下，有限时间内即可失去光滑性。11 月 20 日，Alpöge 与 Buckmaster 又公布了 AI 辅助的无外力论证，关键数值证书仍待公开。",
+      "en": "On September 8, OpenAI published a counterexample found by an internal model. An incompressible viscous fluid starts at rest and loses smoothness in finite time under a particular smooth force. On November 20, Alpöge and Buckmaster posted an AI-assisted unforced argument. Its numerical certificate is still pending."
+    },
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/navier-stokes-solution/"
+    },
+    "sources": [
+      {
+        "name": "Charles Fefferman · Clay",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf"
+      },
+      {
+        "name": "Clay Mathematics Institute",
+        "url": "https://www.claymath.org/news/navier-stokes-announcement/"
+      },
+      {
+        "name": "Bastounis et al.",
+        "url": "https://arxiv.org/abs/2610.08144"
+      },
+      {
+        "name": "Alpöge / Buckmaster",
+        "url": "https://github.com/tristanbuckmaster/navier-stokes"
+      }
+    ],
+    "evidence": "paper",
+    "caveat": {
+      "zh": "Clay 原题允许用带外力的反例作答。独立审读发现，九月书面证明的部分中间推导与 Lean 版本有差异。十一月无外力论证还缺公开的数值证书及其校验。具体机翼的升力和阻力仍须按其几何、来流和边界条件计算。",
+      "en": "Clay allows a counterexample with forcing. An independent review found differences between intermediate steps in the September paper and in Lean. The November unforced claim still awaits a public numerical certificate and its verification. Predicting lift and drag for a wing requires its geometry, incoming flow and boundary conditions."
+    },
+    "checkedOn": "2026-12-01",
+    "topic": "science"
+  },
+  {
+    "id": "musk-superintelligence-arrived-2026-11",
+    "date": "2026-11-22",
+    "target": "ASI",
+    "topic": "people",
+    "kind": "forecast",
+    "evidence": "opinion",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "title": {
+      "zh": "马斯克称超级智能已经到来",
+      "en": "Musk says superintelligence has arrived"
+    },
+    "body": {
+      "zh": "在一场关于黎曼猜想证明的讨论中，马斯克在 X 上写道，超级智能已毫无疑问地到来。",
+      "en": "Responding to a discussion of the Riemann proof on X, Musk said he considered the arrival of superintelligence unequivocal."
+    },
+    "caveat": {
+      "zh": "这条帖子给出了他的结论，未说明怎样检验 AI 在其他领域是否也已超越人类。",
+      "en": "The post gives his conclusion without specifying how to test whether AI has also surpassed humans in other fields."
+    },
+    "source": {
+      "name": "Elon Musk · X",
+      "url": "https://x.com/elonmusk/status/2124464633490850164"
+    },
+    "checkedOn": "2026-12-01",
+    "personaFrom": "musk-smarter-than-human-2024-04",
+    "forecastLabel": {
+      "zh": "已到来",
+      "en": "Already here"
+    }
+  },
+  {
+    "id": "hassabis-agi-window-2026-10",
+    "date": "2026-10-21",
+    "target": "AGI",
+    "topic": "people",
+    "kind": "forecast",
+    "evidence": "opinion",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "title": {
+      "zh": "哈萨比斯把 AGI 预期缩短到两三年",
+      "en": "Hassabis shortens his AGI forecast to two or three years"
+    },
+    "body": {
+      "zh": "他在《华尔街日报》专访中把预期从年内早些时候的三至五年缩短到两至三年，约为 2028 至 2029 年。",
+      "en": "In a Wall Street Journal profile, Hassabis shortened his estimate from three to five years to two or three, roughly 2028–2029."
+    },
+    "caveat": {
+      "zh": "他把 AGI 定义为涵盖人类完整认知能力的系统。",
+      "en": "He defines AGI as a system that spans the full range of human cognition."
+    },
+    "source": {
+      "name": "The Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/demis-hassabis-ai-deepmind-google-isomorphic-2b4e3153"
+    },
+    "checkedOn": "2026-12-01",
+    "sources": [
+      {
+        "name": "The Wall Street Journal · Mint",
+        "url": "https://www.livemint.com/global/why-ai-s-deepest-mind-believes-the-world-is-about-to-change-radically-11792584394493.html"
+      }
+    ],
+    "personaFrom": "deepmind-singularity-foothills-2026-07",
+    "supersedes": "deepmind-singularity-foothills-2026-07",
+    "forecastLabel": {
+      "zh": "2–3 年",
+      "en": "2–3 years"
+    }
+  },
+  {
+    "id": "lecun-human-level-ai-2026-11",
+    "date": "2026-11-03",
+    "target": "AGI",
+    "topic": "people",
+    "kind": "forecast",
+    "evidence": "opinion",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "title": {
+      "zh": "杨立昆预计 2027、2028 年仍达不到人类水平",
+      "en": "LeCun rules out human-level AI in 2027 and 2028"
+    },
+    "body": {
+      "zh": "杨立昆在南洋理工大学说，达到人类水平还需要几项概念突破。他特别关注 AI 能否理解物理世界并据此规划行动。",
+      "en": "At Nanyang Technological University, LeCun said human-level AI still needs several conceptual breakthroughs. He emphasized understanding the physical world and planning actions within it."
+    },
+    "caveat": {
+      "zh": "他说的是整个人类智能水平。演讲在 11 月 3 日举行，录像随后发布。",
+      "en": "The forecast concerns human-level intelligence as a whole. The lecture took place on November 3 and the recording was posted later."
+    },
+    "source": {
+      "name": "NTU · 22:56",
+      "url": "https://www.youtube.com/watch?v=LYZCbAyssgw&t=1376s"
+    },
+    "checkedOn": "2026-12-01",
+    "sources": [
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/computing/news-events/news/detail/are-world-models-the-future-of-ai--insights-from-distinguished-speaker-yann-lecun-and-ccds-faculty"
+      }
+    ],
+    "personaFrom": "lecun-llms-not-agi-2025-02",
+    "supersedes": "lecun-llms-not-agi-2025-02",
+    "forecastLabel": {
+      "zh": "晚于 2028",
+      "en": "After 2028"
+    }
+  },
+  {
+    "id": "hinton-superintelligence-horizons-2026-11",
+    "date": "2026-11-13",
+    "target": "ASI",
+    "topic": "people",
+    "kind": "forecast",
+    "evidence": "opinion",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "title": {
+      "zh": "辛顿谈超级智能的两种时间判断",
+      "en": "Hinton distinguishes his estimate from industry concerns"
+    },
+    "body": {
+      "zh": "9 月受访时，辛顿个人估计超级智能还需 5–10 年。11 月在 PBS，他转述了实验室人士对超级智能可能在未来几年出现的担忧。",
+      "en": "In September, Hinton personally estimated five to ten years to superintelligence. In November he told PBS that people he spoke to at major labs worried it could come within a few years."
+    },
+    "caveat": {
+      "zh": "辛顿在 PBS 回顾自己更早的估计是 10–20 年。他没有在这次访谈中给出新的个人年份。",
+      "en": "On PBS he recalled an earlier estimate of ten to twenty years. He gave no new personal date in that interview."
+    },
+    "source": {
+      "name": "PBS · Firing Line",
+      "url": "https://www.pbs.org/video/geoffrey-hinton-biumi2/"
+    },
+    "checkedOn": "2026-12-01",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://transcripts.cnn.com/show/sitroom/date/2026-09-24/segment/03"
+      }
+    ],
+    "personaFrom": "hinton-ai-risk-warning-2025-06",
+    "supersedes": "hinton-ai-risk-warning-2025-06",
+    "forecastLabel": {
+      "zh": "5–10 年",
+      "en": "5–10 years"
+    }
+  },
+  {
+    "id": "altman-internal-agi-2026-08",
+    "date": "2026-08-26",
+    "target": "AGI",
+    "topic": "people",
+    "kind": "forecast",
+    "evidence": "opinion",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "title": {
+      "zh": "奥特曼预计年底会有他愿称为 AGI 的内部系统",
+      "en": "Altman expects an internal system he would call AGI by year-end"
+    },
+    "body": {
+      "zh": "奥特曼对《时代》说，他预计到 2026 年底，OpenAI 内部会有达到他个人 AGI 标准的系统。",
+      "en": "Altman told TIME he expected an internal OpenAI system to meet his personal standard for AGI by the end of 2026."
+    },
+    "caveat": {
+      "zh": "这是八月作出的预测。11 月 30 日，他与布罗克曼联署主张为超级智能设置可调整的能力上限，文中未宣布达标或给出新年份。",
+      "en": "He made the forecast in August. On November 30, he and Greg Brockman advocated evolving limits on superintelligence without announcing that the threshold had been reached or naming a new date."
+    },
+    "source": {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/08/26/openai-sam-altman-interview/"
+    },
+    "checkedOn": "2026-12-01",
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      }
+    ],
+    "personaFrom": "openai-traditional-agi-2025-01",
+    "supersedes": "openai-traditional-agi-2025-01",
+    "forecastLabel": {
+      "zh": "2026 年底",
+      "en": "End of 2026"
+    }
+  },
+  {
+    "id": "amodei-geniuses-datacenter-2026-09",
+    "date": "2026-09-23",
+    "target": "ASI",
+    "topic": "people",
+    "kind": "forecast",
+    "evidence": "opinion",
+    "deltaMeters": 0,
+    "confidence": {
+      "zh": "中",
+      "en": "medium"
+    },
+    "title": {
+      "zh": "阿莫迪称“天才之国”或只需一两年",
+      "en": "Amodei puts a “country of geniuses” a year or two away"
+    },
+    "body": {
+      "zh": "阿莫迪在联合国安理会说，若当时的进步趋势延续一两年，甚至更短，就可能出现他所说的“数据中心里的天才之国”。",
+      "en": "Amodei told the UN Security Council that another year or two on the same trajectory, possibly less, could yield what he calls a country of geniuses in a datacenter."
+    },
+    "caveat": {
+      "zh": "11 月 30 日他披露，Anthropic 为改善安全和对齐，将下一代模型的预训练从 11 月推到次年 1 月，至少推迟六周。他未给出新的能力到达年份。",
+      "en": "On November 30, he reported that Anthropic had delayed its next model’s pretraining by at least six weeks for security and alignment, from November to January. He gave no revised capability date."
+    },
+    "source": {
+      "name": "United Nations",
+      "url": "https://transcripts.un.org/en/sc/10228"
+    },
+    "checkedOn": "2026-12-01",
+    "sources": [
+      {
+        "name": "Dario Amodei",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      }
+    ],
+    "persona": {
+      "name": "Dario Amodei",
+      "nameZh": "达里奥·阿莫迪",
+      "initials": "DA",
+      "avatar": "amodei",
+      "tone": "coral",
+      "image": "./assets/avatars/dario-amodei.png",
+      "imageFull": "./assets/avatar-originals/dario-amodei.png",
+      "nickname": {
+        "zh": "Anthropic 联合创始人",
+        "en": "Anthropic co-founder"
+      }
+    },
+    "forecastLabel": {
+      "zh": "1–2 年或更早",
+      "en": "1–2 years or less"
+    }
+  },
+  {
     "id": "astra-arc-2026-09",
     "date": "2026-09-03",
     "target": "AGI",

@@ -9,7 +9,12 @@ import worker from "../workers/analytics/worker.mjs";
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const shots = resolve(root, "screenshots/research-2026-09-07");
+const pulse = JSON.parse(await readFile(resolve(root, "data/pulse.json"), "utf8"));
+const records = (await Promise.all(["events", "recent-signals"].map(async (file) =>
+  JSON.parse(await readFile(resolve(root, `data/${file}.json`), "utf8"))
+))).flat();
+const historyIds = records.map(({ id }) => id).filter((id) => !pulse.selectedSignals.includes(id)).sort();
+const shots = resolve(root, `screenshots/research-${pulse.reviewedOn}`);
 await mkdir(shots, { recursive: true });
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 const errors = [];
@@ -59,28 +64,55 @@ try {
       await page.goto(`https://radar.test/?test&lang=${lang}`);
       await page.waitForSelector(".signal-card");
       assert.equal(await page.locator(".issue-band").count(), 0);
+      const schedule = page.locator(width <= 540 ? ".panel-update-mobile" : ".radar-status");
+      assert(await schedule.isVisible());
+      assert.equal(await schedule.locator('[data-i18n="updateCadence"]').innerText(), lang === "zh" ? "每月更新" : "Monthly updates");
+      const nextLabel = pulse.reviewLabels?.[pulse.nextReview]?.[lang] || (lang === "zh" ? "计划复核" : "Planned review");
+      assert((await schedule.textContent()).includes(nextLabel));
+      assert.equal(await page.locator('[data-i18n="nextIssueDate"]').getAttribute("datetime"), pulse.nextReview);
       assert.equal(await page.locator("#asi-beads img").count(), 4);
       assert.equal(await page.locator("#asi-beads .clock-bead-fallback").count(), 0);
       await page.waitForFunction(() => [...document.querySelectorAll("#asi-beads img")].every((img) => img.complete && img.naturalWidth > 0));
       assert.equal(await page.locator("#agi-public").innerText(), "—");
       assert.equal(await page.locator("#asi-public").innerText(), "—");
-      assert((await page.locator('[data-i18n="definitionResultNote"]').innerText()).includes("5"));
+      const ballotHeading = page.locator("#definitions .section-heading");
+      assert.deepEqual(await ballotHeading.locator("p:not(.eyebrow)").allTextContents(), [
+        lang === "zh" ? "为你最认同的 AGI 定义和 ASI 定义各投一票。" : "Vote for the AGI and ASI definitions you agree with most.",
+      ]);
+      assert((await page.locator('.definition-grid + [data-i18n="definitionResultNote"]').innerText()).includes("5"));
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Document overflow ${width}/${lang}`);
       await page.screenshot({ path: `${shots}/${width}-${lang}-top.png` });
-      await page.locator("[data-signal-filter=science]").click();
-      assert.equal(await page.locator(".signal-column").count(), 1);
-      await page.locator("#claude-riemann-2026-08").waitFor();
-      await page.locator("#claude-riemann-2026-08 details").evaluate((el) => { el.open = true; });
-      await page.locator("#claude-riemann-2026-08").screenshot({ path: `${shots}/${width}-${lang}-math.png` });
-      await page.locator("[data-signal-filter=safety]").click();
-      assert.equal(await page.locator(".observation").count(), 1);
-      assert(!(await page.locator(".observation .delta").innerText()).includes("0"));
-      await page.locator("[data-signal-filter=all]").click();
-      await page.locator("[data-show-signals=AGI]").click();
-      assert((await page.locator(".signal-column").first().locator(".signal-card").count()) > 4);
+      if (lang === "zh" && [390, 1440].includes(width)) {
+        await ballotHeading.screenshot({ path: `${shots}/${width}-zh-ballot.png` });
+        await page.locator(".signal-filters").screenshot({ path: `${shots}/${width}-zh-filters.png` });
+      }
+      const filters = page.locator("[data-signal-filter]");
+      assert.deepEqual(await filters.allTextContents(), lang === "zh" ? ["本期新增", "历史信号"] : ["New this issue", "Past signals"]);
+      const displayedIds = () => page.locator(".signal-card[data-signal-id]").evaluateAll(cards =>
+        cards.map(card => card.dataset.signalId).sort());
+      assert.equal(await filters.first().getAttribute("aria-pressed"), "true");
+      assert.deepEqual(await displayedIds(), [...pulse.selectedSignals].sort());
+      assert.equal(await page.locator('#asi-beads [data-event-id="amodei-geniuses-datacenter-2026-09"] img').count(), 1);
+      assert.equal(await page.locator("#amodei-geniuses-datacenter-2026-09 .evidence-label").innerText(), lang === "zh" ? "专家观点" : "Expert view");
+      await page.locator("#claude-riemann-2026-11 details").evaluate((el) => { el.open = true; });
+      await page.locator("#claude-riemann-2026-11").screenshot({ path: `${shots}/${width}-${lang}-math.png` });
+      await filters.last().click();
+      assert.equal(await filters.last().getAttribute("aria-pressed"), "true");
+      for (const target of ["AGI", "ASI"]) await page.locator(`[data-show-signals=${target}]`).click();
+      assert.deepEqual(await displayedIds(), historyIds);
+      assert(!(await page.locator("#metr-hf-incident-2026-08 .delta").innerText()).includes("0"));
+      await filters.first().click();
+      assert.deepEqual(await displayedIds(), [...pulse.selectedSignals].sort());
     }
   }
   assert.equal(delivered.length, 0);
+  const monthlyPulseRoute = "**/data/pulse.json?*";
+  await page.route(monthlyPulseRoute, (route) => route.fulfill({ json: { ...pulse, nextReview: "2027-01-01" } }));
+  await page.goto("https://radar.test/?test&lang=zh");
+  await page.waitForFunction(() => document.querySelector('[data-i18n="nextIssueDate"]').dateTime === "2027-01-01");
+  assert.equal(await page.locator('[data-i18n="nextIssueLabel"]').textContent(), "计划复核");
+  assert((await page.locator('[data-i18n="mobileUpdateSummary"]').textContent()).includes("计划复核 1月1日"));
+  await page.unroute(monthlyPulseRoute);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("https://radar.test/?test&lang=zh");
   await page.waitForSelector("#asi-beads img");
@@ -129,6 +161,8 @@ try {
   dataUnavailable = true;
   await page.goto("https://radar.test/?test&lang=zh");
   await page.waitForSelector(".signal-card");
+  assert.equal(await page.locator(".signal-filters").isVisible(), false);
+  assert.equal(await page.locator("#signal-issue-status").innerText(), "期次暂不可用，以下显示全部信号。");
   assert.equal(await page.locator("#agi-date").innerText(), "—");
   assert.equal(await page.locator('[data-i18n="definitionResultNote"]').innerText(), "数据暂不可用");
   assert.equal(await page.locator(".definition-list li").count(), 0);

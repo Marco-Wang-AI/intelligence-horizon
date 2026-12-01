@@ -14,12 +14,19 @@ test("new signals have sources, bilingual boundaries and non-additive weights", 
     assert(["AGI", "ASI"].includes(item.target));
     assert.equal(new URL(item.source.url).protocol, "https:");
     for (const lang of ["zh", "en"]) for (const field of ["title", "body", "caveat"]) assert(item[field][lang]);
-    if (item.supersedes) assert(old.some((record) => record.id === item.supersedes));
+    if (item.supersedes) {
+      assert(ids.includes(item.supersedes) && item.supersedes !== item.id);
+    }
+    for (const source of item.sources || []) assert.equal(new URL(source.url).protocol, "https:");
+    if (item.kind === "forecast") {
+      assert.equal(item.evidence, "opinion");
+      for (const lang of ["zh", "en"]) assert(item.forecastLabel[lang]);
+    }
     if (item.personaFrom) assert(old.some((record) => record.id === item.personaFrom));
-    if (item.kind === "observation") assert.equal(item.deltaMeters, 0);
+    if (item.kind === "observation" || item.kind === "forecast") assert.equal(item.deltaMeters, 0);
     else assert(Number.isFinite(item.deltaMeters) && item.deltaMeters < 0);
   }
-  for (const item of old) for (const key of ["image", "imageFull"]) {
+  for (const item of [...old, ...recent]) for (const key of ["image", "imageFull"]) {
     if (item.persona?.[key]) assert(existsSync(resolve(root, item.persona[key].split("?")[0])));
   }
 });

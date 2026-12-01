@@ -53,7 +53,7 @@
       })();
     </script>
     <!-- End Cloudflare Web Analytics -->
-    <link rel="stylesheet" href="./styles.css?v=20260907-research" />
+    <link rel="stylesheet" href="./styles.css?v=20261201-2" />
     <script type="module" src="./analytics.js?v=20260907"></script>
   </head>
   <body>
@@ -99,15 +99,16 @@
         <div class="radar-status" aria-label="Radar update schedule">
           <span class="status-cadence">
             <i aria-hidden="true"></i>
-            <strong data-i18n="updateCadence">Updated every two weeks</strong>
+            <strong data-i18n="updateCadence">Monthly updates</strong>
+            <small data-i18n="reviewSchedule">Collected on the 1st, published after review</small>
           </span>
           <span>
             <small data-i18n="currentIssueLabel">Current pulse</small>
-            <time datetime="2026-08-01" data-i18n="currentIssueDate">August 1, 2026</time>
+            <time datetime="2026-12-01" data-i18n="currentIssueDate">December 1, 2026</time>
           </span>
           <span>
-            <small data-i18n="nextIssueLabel">Next pulse</small>
-            <time datetime="2026-08-15" data-i18n="nextIssueDate">August 15, 2026</time>
+            <small data-i18n="nextIssueLabel">Planned year-end review</small>
+            <time datetime="2026-12-30" data-i18n="nextIssueDate">December 30, 2026</time>
           </span>
         </div>
         <div class="radar-track">
@@ -119,7 +120,10 @@
             </p>
             <p data-i18n="agiRadarHint">The year at the radar center is the current expert forecast for AGI; the distance below each portrait shows whether that signal pulls the forecast closer or pushes it farther away.</p>
           </div>
-          <p class="panel-update-mobile" data-i18n="mobileUpdateSummary">Biweekly · Current: Aug 1 · Next: Aug 15</p>
+          <p class="panel-update-mobile">
+            <strong data-i18n="updateCadence">Monthly updates</strong> · <span data-i18n="reviewSchedule">Collected on the 1st, published after review</span><br />
+            <span data-i18n="mobileUpdateSummary">Dec 1 issue · Planned year-end review Dec 30</span>
+          </p>
           <div class="signal-radar" style="--progress: 62%">
             <span class="radar-ring outer" aria-hidden="true"></span>
             <span class="radar-ring middle" aria-hidden="true"></span>
@@ -137,6 +141,7 @@
             <span><i class="position"></i><b data-i18n="clockPositionLabel">Forecast center</b></span>
             <span><i class="closer"></i><b data-i18n="clockKeyEarlier">closer</b></span>
             <span><i class="farther"></i><b data-i18n="clockKeyLater">farther</b></span>
+            <span><i class="neutral"></i><b data-i18n="filterPeople">Forecasts</b></span>
           </div>
           <div class="clock-event" id="agi-clock-event" aria-live="polite"></div>
           <dl class="clock-compare">
@@ -181,6 +186,7 @@
             <span><i class="position"></i><b data-i18n="clockPositionLabel">Forecast center</b></span>
             <span><i class="closer"></i><b data-i18n="clockKeyEarlier">closer</b></span>
             <span><i class="farther"></i><b data-i18n="clockKeyLater">farther</b></span>
+            <span><i class="neutral"></i><b data-i18n="filterPeople">Forecasts</b></span>
           </div>
           <div class="clock-event" id="asi-clock-event" aria-live="polite"></div>
           <dl class="clock-compare">
@@ -211,10 +217,7 @@
           <p class="eyebrow" data-i18n="definitionsEyebrow">Definition ballot</p>
           <h2 id="definitions-title" data-i18n="definitionsTitle">Same acronym. Very different meanings.</h2>
           <p class="definition-update-note" data-i18n="definitionUpdateNote">
-            The current definitions are reviewed every two weeks using the vote results; leading candidates may enter the next radar update.
-          </p>
-          <p class="definition-result-note" data-i18n="definitionResultNote">
-            First ballot snapshot: 5 valid responses. Elon Musk leads AGI with 2 votes (40%); Dario Amodei leads ASI with 2 votes (40%).
+            Vote for the AGI and ASI definitions you agree with most.
           </p>
         </div>
         <div class="definition-grid">
@@ -237,18 +240,19 @@
             <ol class="definition-list" id="asi-definition-list"></ol>
           </article>
         </div>
+        <p class="definition-result-note" data-i18n="definitionResultNote"></p>
       </section>
 
       <section class="content-band" id="signals">
         <div class="section-heading">
           <p class="eyebrow" data-i18n="signalsEyebrow">Radar notes</p>
-          <h2 data-i18n="signalsTitle">What changed the distance?</h2>
+          <h2 id="signals-title" data-i18n="signalsTitle">What changed the distance?</h2>
         </div>
-        <div class="signal-filters" role="group" aria-label="Signal topics">
-          <button type="button" data-signal-filter="all" aria-pressed="true" data-i18n="filterAll">All signals</button>
-          <button type="button" data-signal-filter="science" aria-pressed="false" data-i18n="filterScience">Science & math</button>
-          <button type="button" data-signal-filter="safety" aria-pressed="false" data-i18n="filterSafety">Safety watch</button>
+        <div class="signal-filters" role="group" aria-labelledby="signals-title">
+          <button type="button" data-signal-filter="issue" aria-controls="signal-list" aria-pressed="true" data-i18n="filterIssue">New this issue</button>
+          <button type="button" data-signal-filter="history" aria-controls="signal-list" aria-pressed="false" data-i18n="filterHistory">Past signals</button>
         </div>
+        <p id="signal-issue-status" class="empty-signals" data-i18n="issueUnavailable" hidden>Issue details are unavailable. Showing all signals.</p>
         <div class="signal-list" id="signal-list"></div>
       </section>
 
@@ -270,7 +274,7 @@
           <p data-i18n="pulseCopy">
             Dates are only half the fun. The other half is watching people disagree about what AGI and ASI actually mean.
           </p>
-          <p class="pulse-note" data-i18n="pulseNote">The first definition ballot is now live: 5 valid responses so far. Keep voting and the next pulse may move again.</p>
+          <p class="pulse-note" data-i18n="pulseNote"></p>
         </div>
 
         <div class="survey-panel" aria-labelledby="survey-panel-title">
@@ -338,6 +342,6 @@
     <section class="privacy-note">
       <details><summary data-i18n="privacyTitle">Measurement & privacy</summary><p data-i18n="privacyCopy"></p><p id="tracking-status"></p></details>
     </section>
-    <script src="./app.js?v=20260907-research"></script>
+    <script src="./app.js?v=20261201-3"></script>
   </body>
 </html>

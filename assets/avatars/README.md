@@ -10,6 +10,7 @@ Current set:
 
 - `andrew-ng.png`
 - `coding-agent.png`
+- `dario-amodei.png`
 - `demis-cartoon.png`
 - `elon-musk.png`
 - `fei-fei-li.png`
@@ -27,6 +28,7 @@ Full-resolution originals:
 
 - `../avatar-originals/andrew-ng.png`
 - `../avatar-originals/coding-agent.png`
+- `../avatar-originals/dario-amodei.png`
 - `../avatar-originals/demis-cartoon.png`
 - `../avatar-originals/elon-musk.png`
 - `../avatar-originals/fei-fei-li.png`

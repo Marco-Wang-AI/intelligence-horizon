@@ -1,6 +1,21 @@
 {
-  "reviewedOn": "2026-09-07",
-  "nextReview": "2026-09-21",
+  "reviewedOn": "2026-12-01",
+  "nextReview": "2026-12-30",
+  "reviewLabels": {
+    "2026-12-30": { "zh": "计划年末复盘", "en": "Planned year-end review" }
+  },
+  "selectedSignals": [
+    "claude-riemann-2026-11",
+    "ai-research-acceleration-2026-11",
+    "epoch-metr-real-work-2026-11",
+    "navier-stokes-2026-11",
+    "musk-superintelligence-arrived-2026-11",
+    "hassabis-agi-window-2026-10",
+    "lecun-human-level-ai-2026-11",
+    "hinton-superintelligence-horizons-2026-11",
+    "altman-internal-agi-2026-08",
+    "amodei-geniuses-datacenter-2026-09"
+  ],
   "baseline": { "agi": 2028, "asi": 2032, "kind": "editorial_reference" },
   "definitionBallot": { "asOf": "2026-08-01", "responses": 5, "source": "user_supplied_wjx_screenshots", "status": "snapshot" },
   "publicForecast": { "status": "not_collected", "responses": null, "agi": null, "asi": null }
