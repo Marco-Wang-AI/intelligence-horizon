@@ -1,6 +1,7 @@
 {
   "agi": [
     {
+      "id": "openai-charter",
       "text": {
         "en": "AGI is a highly autonomous system that outperforms humans at most economically valuable work.",
         "zh": "AGI 是高度自主，并能在大多数有经济价值的工作上超过人类的系统。"
@@ -16,6 +17,7 @@
       "votes": 1
     },
     {
+      "id": "hassabis-cognition",
       "text": {
         "en": "AGI should exhibit the full range of cognitive capabilities humans possess.",
         "zh": "AGI 应当具备人类拥有的全部认知能力。"
@@ -31,6 +33,7 @@
       "votes": 1
     },
     {
+      "id": "lecun-world-models",
       "text": {
         "en": "Human-level AI needs world models and common sense so it can predict, reason, and plan in unfamiliar situations.",
         "zh": "人类水平的 AI 需要世界模型和常识，才能在陌生情境中预测、推理与规划。"
@@ -46,6 +49,8 @@
       "votes": 0
     },
     {
+      "id": "musk-smartest-human",
+      "current": true,
       "text": {
         "en": "AGI is reached when AI becomes smarter than the smartest individual human.",
         "zh": "当 AI 比最聪明的单个人类更聪明时，就达到了 AGI。"
@@ -61,6 +66,7 @@
       "votes": 2
     },
     {
+      "id": "liang-multimodal",
       "text": {
         "en": "The path to AGI may require more than self-learning in math and code; multimodal learning in the real human world may also be necessary.",
         "zh": "通往 AGI，不只是数学和代码里的自我学习；通过多模态参与人类真实世界的学习，也可能是必要条件。"
@@ -78,6 +84,7 @@
   ],
   "asi": [
     {
+      "id": "bostrom-domains",
       "text": {
         "en": "ASI is an intellect that greatly exceeds human cognitive performance across virtually every domain of interest.",
         "zh": "ASI 是在几乎所有重要领域都大幅超过人类认知表现的智能。"
@@ -93,6 +100,7 @@
       "votes": 0
     },
     {
+      "id": "openai-scale",
       "text": {
         "en": "Superintelligence is AI dramatically more capable than AGI, exceeding expert skill in most domains and operating at corporation scale.",
         "zh": "超级智能比 AGI 强得多：在多数领域超过专家，并能完成一家大型公司的生产活动。"
@@ -108,6 +116,7 @@
       "votes": 1
     },
     {
+      "id": "altman-leadership",
       "text": {
         "en": "A candidate threshold is AI that can outperform any AI-assisted human at leading a major company, country, or research lab.",
         "zh": "一个候选门槛是：AI 管理大公司、国家或大型实验室，比任何借助 AI 的人类都做得更好。"
@@ -123,6 +132,8 @@
       "votes": 1
     },
     {
+      "id": "amodei-geniuses",
+      "current": true,
       "text": {
         "en": "Powerful AI is like a country of Nobel-level geniuses in a datacenter, working autonomously and much faster than humans.",
         "zh": "强大 AI 就像“数据中心里的天才之国”：达到诺奖级水平，能自主工作，并远快于人类。"
@@ -138,6 +149,7 @@
       "votes": 2
     },
     {
+      "id": "superalignment-oversight",
       "text": {
         "en": "Superintelligence means AI systems much smarter than humans, beyond reliable human supervision.",
         "zh": "超级智能是远比人类聪明、已经超出人类可靠监督能力的 AI 系统。"

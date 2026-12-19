@@ -6,6 +6,14 @@ All notable changes to AGI Radar / AGI 小雷达 are documented here.
 
 ## [Unreleased]
 
+## Site Update - 2026-12-19
+
+- Enter, revise or withdraw either arrival year from the homepage or radar panels without signing in. Participants see the median for a question once it has five responses. Editorial years and survey data remain separate.
+- Vote for AGI and ASI definitions independently, switch or withdraw a choice, and see the tally after voting. Author links still open sources. The full surveys and historical responses remain separate.
+- Separate English and Chinese URLs with static text, source links and survey links. Legacy language links still work.
+- Link to a signal by its date. Dated editions start on December 1, 2026. Earlier signals retain their original dates in the archive.
+- Generate bilingual Markdown, `llms.txt`, `llms-full.txt` and the sitemap with the site.
+
 ## Site Update - 2026-12-01
 
 - December 1 review: the Riemann proof, AI-assisted AI research, open-ended work evaluations, and forced and unforced Navier–Stokes results. Six forecasters appear alongside the evidence.

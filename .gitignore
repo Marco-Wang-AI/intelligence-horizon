@@ -6,6 +6,8 @@ __pycache__/
 .wrangler/
 workers/analytics/wrangler.jsonc
 workers/analytics/.dev.vars
+workers/votes/wrangler.jsonc
+workers/votes/.dev.vars
 reports/
 
 # Local reference photos used for avatar generation. Keep them off GitHub.

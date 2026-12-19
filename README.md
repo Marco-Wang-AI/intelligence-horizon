@@ -59,7 +59,11 @@ Signal entries now live in `data/events.json`. A signal follows this shape:
 }
 ```
 
-## Public Vote Draft
+## Arrival forecasts, definition votes and surveys
+
+Choose “Predict the years” or “Add year” on a radar panel. Enter either four-digit calendar year or both. Click a saved year to edit, or clear it and save to withdraw. Each browser retains one active forecast per question. Participants see the question's median from five submissions onward. For even counts, the median is the mean of the two middle years. Survey responses and editorial years remain separate.
+
+Choose one definition each for AGI and ASI. The two languages share votes. Click an author to read the source. Results appear for each question after voting. The same browser can change or withdraw a choice while it retains its random key. The published definition and reference years stay independent of voting.
 
 Starter questions:
 
@@ -78,7 +82,7 @@ Optional later fields:
 - Confidence level.
 - Free-form reason.
 
-Responses are collected in Wenjuanxing and Google Forms for the first launch. The aggregation plan is documented in `docs/vote-backend.md`.
+Full survey responses stay in Wenjuanxing and Google Forms. The [voting service](./docs/vote-backend.md) keeps historical survey results separate from website votes.
 
 ## Privacy and Analytics
 
@@ -103,7 +107,7 @@ Pull requests also have a short checklist so contributors remember sources, bili
 - Debate a timeline movement delta.
 - Translate copy.
 - Improve the public-vote questions.
-- Add a backend for public vote collection.
+- Test definition voting and keyboard access.
 - Contribute to the monthly update.
 
 ## Launch Copy
@@ -112,6 +116,18 @@ Short launch drafts for X/Twitter and WeChat are in `docs/launch-copy.md`.
 
 ## Local Preview
 
-Open `index.html` in a browser, or run any static server in this folder.
+Build with Node.js 24 and serve the project with an isolated local voting database.
+
+```sh
+node scripts/build-site.mjs
+node scripts/build-site.mjs --check
+node scripts/preview.mjs
+```
+
+Open the [English](http://127.0.0.1:4187/) or [Chinese](http://127.0.0.1:4187/zh/) homepage. Local visits are excluded from analytics.
+
+After editorial review, update the source data and `data/pulse.json`, then rebuild. Keep earlier snapshots in `data/issues/`. The generator produces bilingual homepages, dated issues, archives, Markdown mirrors, `llms.txt`, `llms-full.txt` and the sitemap. Edit the templates in `scripts/` to change the generated pages. The `--check` option verifies them without writing files.
+
+Publish only after preview approval. Include the generated files and `.nojekyll` to serve Markdown directly.
 
 Version history is documented in [`CHANGELOG.md`](./CHANGELOG.md).

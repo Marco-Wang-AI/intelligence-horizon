@@ -1,0 +1,9 @@
+{
+  "name": "agi-radar-votes",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-05-22",
+  "vars": { "ALLOWED_ORIGINS": "https://marco-wang-ai.github.io" },
+  "d1_databases": [{ "binding": "DB", "database_name": "agi-radar-votes", "database_id": "REPLACE_AFTER_APPROVAL" }],
+  "triggers": { "crons": ["*/10 * * * *"] },
+  "observability": { "enabled": false }
+}

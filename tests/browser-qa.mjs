@@ -34,7 +34,7 @@ let collectionEnabled = false;
 let dataUnavailable = false;
 const delivered = [];
 const unexpected = [];
-await context.route("**/*", async (route) => {
+async function serveLocal(route) {
   const req = route.request();
   const url = new URL(req.url());
   if (url.hostname === "collector.test") {
@@ -46,22 +46,47 @@ await context.route("**/*", async (route) => {
     if (url.hostname !== "static.cloudflareinsights.com") unexpected.push(req.url());
     return route.abort();
   }
-  if (url.pathname === "/data/analytics-config.json") return route.fulfill({ json: { endpoint: collectionEnabled ? "https://collector.test/collect" : null } });
-  if (dataUnavailable && ["/data/pulse.json", "/data/definitions.json"].includes(url.pathname)) return route.fulfill({ status: 503, body: "Unavailable" });
-  const path = resolve(root, `.${url.pathname === "/" ? "/index.html" : url.pathname}`);
+  const pathname = url.pathname.replace(/^\/intelligence-horizon\//, "/");
+  if (pathname === "/data/analytics-config.json") return route.fulfill({ json: { endpoint: collectionEnabled ? "https://collector.test/collect" : null } });
+  if (dataUnavailable && pathname.startsWith("/data/")) return route.fulfill({ status: 503, body: "Unavailable" });
+  const path = resolve(root, `.${pathname}${pathname.endsWith("/") ? "index.html" : ""}`);
   if (!path.startsWith(root + "/")) return route.abort();
   const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png" };
   try { return route.fulfill({ body: await readFile(path), contentType: types[extname(path)] || "application/octet-stream" }); }
   catch { return route.fulfill({ status: 404, body: "Not found" }); }
-});
+}
+await context.route("**/*", serveLocal);
 try {
+  const noScripts = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
+  await noScripts.route("**/*", serveLocal);
+  const reader = await noScripts.newPage();
+  const project = "https://radar.test/intelligence-horizon/";
+  const signal = "navier-stokes-2026-11";
+  for (const lang of ["zh", "en"]) {
+    const home = project + (lang === "zh" ? "zh/" : "");
+    await reader.goto(home);
+    assert.equal(await reader.locator("html").getAttribute("lang"), lang === "zh" ? "zh-CN" : "en");
+    assert.equal(await reader.locator(".signal-card-source").count(), pulse.selectedSignals.length);
+    assert.equal(await reader.locator("#agi-date").textContent(), String(pulse.baseline.agi));
+    assert.equal(await reader.locator("#asi-public").textContent(), "—");
+    assert.equal(new URL(await reader.locator("[data-survey=primary]").getAttribute("href")).host, lang === "zh" ? "v.wjx.cn" : "docs.google.com");
+    assert.equal(await reader.locator('[rel=alternate][type="text/markdown"]').getAttribute("href"), "index.md");
+    await reader.locator(`#${signal} .signal-date`).click();
+    assert.equal(reader.url(), `${home}issues/${pulse.reviewedOn}/#${signal}`);
+    assert.equal(await reader.locator(`#${signal} .signal-card-source`).getAttribute("href"), records.find(row => row.id === signal).source.url);
+    const archive = await reader.locator(".log-nav a[href$='archive/']").getAttribute("href");
+    await reader.goto(new URL(archive, reader.url()).href);
+    assert.equal(reader.url(), home + "archive/");
+    assert.equal(await reader.locator(".signal-card").count(), historyIds.length);
+  }
+  await noScripts.close();
   const page = await context.newPage();
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("request", (r) => assert(!r.url().includes("starter-votes.json"), "Demo votes must not load"));
   for (const width of [1440, 900, 390, 320]) {
     for (const lang of ["zh", "en"]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(`https://radar.test/?test&lang=${lang}`);
+      await page.goto(`https://radar.test/${lang === "zh" ? "zh/" : ""}?test`);
       await page.waitForSelector(".signal-card");
       assert.equal(await page.locator(".issue-band").count(), 0);
       const schedule = page.locator(width <= 540 ? ".panel-update-mobile" : ".radar-status");
@@ -79,7 +104,7 @@ try {
       assert.deepEqual(await ballotHeading.locator("p:not(.eyebrow)").allTextContents(), [
         lang === "zh" ? "为你最认同的 AGI 定义和 ASI 定义各投一票。" : "Vote for the AGI and ASI definitions you agree with most.",
       ]);
-      assert((await page.locator('.definition-grid + [data-i18n="definitionResultNote"]').innerText()).includes("5"));
+      assert((await page.locator('.definition-grid + [data-i18n="definitionResultNote"]').innerText()).includes(String(pulse.definitionBallot.responses)));
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Document overflow ${width}/${lang}`);
       await page.screenshot({ path: `${shots}/${width}-${lang}-top.png` });
       if (lang === "zh" && [390, 1440].includes(width)) {
@@ -88,16 +113,17 @@ try {
       }
       const filters = page.locator("[data-signal-filter]");
       assert.deepEqual(await filters.allTextContents(), lang === "zh" ? ["本期新增", "历史信号"] : ["New this issue", "Past signals"]);
-      const displayedIds = () => page.locator(".signal-card[data-signal-id]").evaluateAll(cards =>
+      const displayedIds = () => page.locator(".signal-card[data-signal-id]:visible").evaluateAll(cards =>
         cards.map(card => card.dataset.signalId).sort());
-      assert.equal(await filters.first().getAttribute("aria-pressed"), "true");
+      assert.equal(await filters.first().getAttribute("aria-current"), "true");
       assert.deepEqual(await displayedIds(), [...pulse.selectedSignals].sort());
       assert.equal(await page.locator('#asi-beads [data-event-id="amodei-geniuses-datacenter-2026-09"] img').count(), 1);
       assert.equal(await page.locator("#amodei-geniuses-datacenter-2026-09 .evidence-label").innerText(), lang === "zh" ? "专家观点" : "Expert view");
       await page.locator("#claude-riemann-2026-11 details").evaluate((el) => { el.open = true; });
       await page.locator("#claude-riemann-2026-11").screenshot({ path: `${shots}/${width}-${lang}-math.png` });
       await filters.last().click();
-      assert.equal(await filters.last().getAttribute("aria-pressed"), "true");
+      await page.waitForSelector('[data-signal-filter=history][aria-current=true]');
+      assert.equal((await displayedIds()).length, 8);
       for (const target of ["AGI", "ASI"]) await page.locator(`[data-show-signals=${target}]`).click();
       assert.deepEqual(await displayedIds(), historyIds);
       assert(!(await page.locator("#metr-hf-incident-2026-08 .delta").innerText()).includes("0"));
@@ -106,15 +132,14 @@ try {
     }
   }
   assert.equal(delivered.length, 0);
-  const monthlyPulseRoute = "**/data/pulse.json?*";
-  await page.route(monthlyPulseRoute, (route) => route.fulfill({ json: { ...pulse, nextReview: "2027-01-01" } }));
-  await page.goto("https://radar.test/?test&lang=zh");
-  await page.waitForFunction(() => document.querySelector('[data-i18n="nextIssueDate"]').dateTime === "2027-01-01");
-  assert.equal(await page.locator('[data-i18n="nextIssueLabel"]').textContent(), "计划复核");
-  assert((await page.locator('[data-i18n="mobileUpdateSummary"]').textContent()).includes("计划复核 1月1日"));
-  await page.unroute(monthlyPulseRoute);
+  await page.goto(project + "?lang=zh&test&utm_source=x#signals");
+  await page.waitForURL(project + "zh/?test=&utm_source=x#signals");
+  await page.locator(`#${signal} .signal-date`).click();
+  await page.locator("[data-lang=en]").click();
+  assert.equal(page.url(), `${project}issues/${pulse.reviewedOn}/?test=#${signal}`);
+  assert.equal(await page.locator("html").getAttribute("lang"), "en");
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("https://radar.test/?test&lang=zh");
+  await page.goto("https://radar.test/zh/?test");
   await page.waitForSelector("#asi-beads img");
   await page.locator(".clock-panel.asi").scrollIntoViewIfNeeded();
   const scanned = new Set();
@@ -128,6 +153,7 @@ try {
   collectionEnabled = true;
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("https://radar.test/?lang=zh&utm_source=x&utm_campaign=research_pulse_2026_09");
+  await page.waitForURL("https://radar.test/zh/?utm_source=x&utm_campaign=research_pulse_2026_09");
   await page.waitForFunction(() => window.radarAnalytics?.enabled);
   await page.waitForSelector(".signal-avatar.has-image");
   await page.locator(".clock-bead").first().click();
@@ -159,13 +185,13 @@ try {
   await page.waitForTimeout(200);
   assert.equal(delivered.length, countBeforeTest);
   dataUnavailable = true;
-  await page.goto("https://radar.test/?test&lang=zh");
+  await page.goto("https://radar.test/zh/?test");
   await page.waitForSelector(".signal-card");
-  assert.equal(await page.locator(".signal-filters").isVisible(), false);
-  assert.equal(await page.locator("#signal-issue-status").innerText(), "期次暂不可用，以下显示全部信号。");
-  assert.equal(await page.locator("#agi-date").innerText(), "—");
-  assert.equal(await page.locator('[data-i18n="definitionResultNote"]').innerText(), "数据暂不可用");
-  assert.equal(await page.locator(".definition-list li").count(), 0);
+  assert.equal(await page.locator(".signal-filters").isVisible(), true);
+  assert.equal(await page.locator(".signal-card").count(), pulse.selectedSignals.length);
+  assert.equal(await page.locator("#agi-date").innerText(), String(pulse.baseline.agi));
+  assert((await page.locator('[data-i18n="definitionResultNote"]').innerText()).includes("核验"));
+  assert((await page.locator(".definition-list li").count()) > 0);
   assert.deepEqual(errors, []);
   assert.deepEqual(unexpected, []);
   console.log(JSON.stringify({ status: "PASS", viewports: 4, languages: 2, delivered, report, screenshots: shots }, null, 2));

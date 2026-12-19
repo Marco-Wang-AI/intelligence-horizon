@@ -1,0 +1,701 @@
+# AGI 小雷达 · 2026-12-01
+
+[查看网页](https://marco-wang-ai.github.io/intelligence-horizon/zh/)
+
+编辑参考年份 · AGI 2028 · ASI 2032
+
+参考年份由项目编辑设定。雷达米是不可累加的相对判断，不是概率或提前天数；同一模型的不同成果可能重叠。公开论文、独立评测与专家观点，是不同类型的证据。
+
+可在首页分别预测 AGI 和 ASI 的到来年份。每项满 5 份后，提交该项的读者可查看站内中位数。
+
+每月更新 · 1 日选题，复核后发布 · 计划年末复盘 2026-12-30
+
+[雷达记录 · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/) · [历史信号](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/)
+
+## 本期新增
+
+### 2026-11-20 · [数学家与 Claude 给出黎曼猜想的完整证明](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#claude-riemann-2026-11)
+
+ASI · Lean FRO / Mathlib · 独立评测 / 调查 · 靠近 120 米 · 编辑置信度 高 · 来源复核 2026-12-01
+
+Levent Alpöge 引导研究路线，Claude 提出关键步骤。11 月 21 日，Lean 与 Mathlib 团队独立确认，形式化证明确实覆盖经典猜想的全部非平凡零点。
+
+**证据与边界** · 8 月的结果把临界线上零点比例的下界推至 67.2%。11 月的新证明与 Mathlib 已有命题一致，多个独立检查器均通过。数学界仍在梳理论证思路，Clay 官网仍将该题标为 Active。
+
+来源 · [Lean FRO / Mathlib](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) · [Levent Alpöge](https://alpo.ge/remark.pdf) · [Andrew Sutherland · MIT](https://math.mit.edu/~drew/grh/) · [Clay Mathematics Institute](https://www.claymath.org/millennium/riemann-hypothesis/)
+
+### 2026-11-18 · [AI 开始加快下一代模型的研发](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#ai-research-acceleration-2026-11)
+
+ASI · METR / OpenAI · 独立评测 / 调查 · 靠近 90 米 · 编辑置信度 中 · 来源复核 2026-12-01
+
+METR 驻场评估认为，Anthropic 模型在定义明确的任务上的能力进步速度可能已翻倍。OpenAI 报告，智能体独立完成原需研究员 4–8 小时任务的比例从 3 月的 13% 升至 10 月的 35%。
+
+**证据与边界** · METR 的 11 月 5 日报告以 2024 年 3 月至 2025 年 10 月为基线。AI 对加速贡献多大仍有不确定性，部分内部证据未公开。OpenAI 的工时是估计值，各月交给模型的任务也有变化。
+
+来源 · [METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) · [OpenAI](https://openai.com/index/research-acceleration-jagged-frontier/)
+
+### 2026-11-20 · [开放研究任务仍需要人收尾](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#epoch-metr-real-work-2026-11)
+
+AGI · Epoch AI / METR · 独立评测 / 调查 · 观察 · 不加权 · 编辑置信度 中 · 来源复核 2026-12-01
+
+Epoch 让六款模型做四类日常研究工作，没有一款交出达到员工标准的成品。两款 Claude 的数据中心调研已达到外包研究员水平，交付前仍需编辑。
+
+**证据与边界** · Epoch 的 11 月 17 日评测中，每款模型每题仅试一次。METR 的 11 月 20 日报告显示，在另一组软件与优化任务上，模型成功率达 50% 所对应的人类专家工时约每 3.6 个月翻倍。反馈模糊时，模型的判断仍落后于专家。
+
+来源 · [Epoch AI](https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work) · [METR](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)
+
+### 2026-11-20 · [三维纳维–斯托克斯方程在光滑外力下出现奇性](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#navier-stokes-2026-11)
+
+ASI · 纳维–斯托克斯方程 · 公开论文与形式化 · 靠近 60 米 · 编辑置信度 中 · 来源复核 2026-12-01
+
+9 月 8 日，OpenAI 公布了内部模型构造的反例。三维不可压黏性流体从静止出发，在特定光滑外力作用下，有限时间内即可失去光滑性。11 月 20 日，Alpöge 与 Buckmaster 又公布了 AI 辅助的无外力论证，关键数值证书仍待公开。
+
+**证据与边界** · Clay 原题允许用带外力的反例作答。独立审读发现，九月书面证明的部分中间推导与 Lean 版本有差异。十一月无外力论证还缺公开的数值证书及其校验。具体机翼的升力和阻力仍须按其几何、来流和边界条件计算。
+
+来源 · [OpenAI](https://openai.com/index/navier-stokes-solution/) · [Charles Fefferman · Clay](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) · [Clay Mathematics Institute](https://www.claymath.org/news/navier-stokes-announcement/) · [Bastounis et al.](https://arxiv.org/abs/2610.08144) · [Alpöge / Buckmaster](https://github.com/tristanbuckmaster/navier-stokes)
+
+### 2026-11-22 · [马斯克称超级智能已经到来](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#musk-superintelligence-arrived-2026-11)
+
+ASI · 埃隆·马斯克 · 专家观点 · 人物判断 · 已到来 · 编辑置信度 中 · 来源复核 2026-12-01
+
+在一场关于黎曼猜想证明的讨论中，马斯克在 X 上写道，超级智能已毫无疑问地到来。
+
+**证据与边界** · 这条帖子给出了他的结论，未说明怎样检验 AI 在其他领域是否也已超越人类。
+
+来源 · [Elon Musk · X](https://x.com/elonmusk/status/2124464633490850164)
+
+### 2026-10-21 · [哈萨比斯把 AGI 预期缩短到两三年](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#hassabis-agi-window-2026-10)
+
+AGI · 德米斯·哈萨比斯 · 专家观点 · 人物判断 · 2–3 年 · 编辑置信度 中 · 来源复核 2026-12-01
+
+他在《华尔街日报》专访中把预期从年内早些时候的三至五年缩短到两至三年，约为 2028 至 2029 年。
+
+**证据与边界** · 他把 AGI 定义为涵盖人类完整认知能力的系统。
+
+来源 · [The Wall Street Journal](https://www.wsj.com/tech/ai/demis-hassabis-ai-deepmind-google-isomorphic-2b4e3153) · [The Wall Street Journal · Mint](https://www.livemint.com/global/why-ai-s-deepest-mind-believes-the-world-is-about-to-change-radically-11792584394493.html)
+
+### 2026-11-03 · [杨立昆预计 2027、2028 年仍达不到人类水平](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#lecun-human-level-ai-2026-11)
+
+AGI · 杨立昆 · 专家观点 · 人物判断 · 晚于 2028 · 编辑置信度 中 · 来源复核 2026-12-01
+
+杨立昆在南洋理工大学说，达到人类水平还需要几项概念突破。他特别关注 AI 能否理解物理世界并据此规划行动。
+
+**证据与边界** · 他说的是整个人类智能水平。演讲在 11 月 3 日举行，录像随后发布。
+
+来源 · [NTU · 22:56](https://www.youtube.com/watch?v=LYZCbAyssgw&t=1376s) · [Nanyang Technological University](https://www.ntu.edu.sg/computing/news-events/news/detail/are-world-models-the-future-of-ai--insights-from-distinguished-speaker-yann-lecun-and-ccds-faculty)
+
+### 2026-11-13 · [辛顿谈超级智能的两种时间判断](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#hinton-superintelligence-horizons-2026-11)
+
+ASI · 杰弗里·辛顿 · 专家观点 · 人物判断 · 5–10 年 · 编辑置信度 中 · 来源复核 2026-12-01
+
+9 月受访时，辛顿个人估计超级智能还需 5–10 年。11 月在 PBS，他转述了实验室人士对超级智能可能在未来几年出现的担忧。
+
+**证据与边界** · 辛顿在 PBS 回顾自己更早的估计是 10–20 年。他没有在这次访谈中给出新的个人年份。
+
+来源 · [PBS · Firing Line](https://www.pbs.org/video/geoffrey-hinton-biumi2/) · [CNN](https://transcripts.cnn.com/show/sitroom/date/2026-09-24/segment/03)
+
+### 2026-08-26 · [奥特曼预计年底会有他愿称为 AGI 的内部系统](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#altman-internal-agi-2026-08)
+
+AGI · 山姆·奥特曼 · 专家观点 · 人物判断 · 2026 年底 · 编辑置信度 中 · 来源复核 2026-12-01
+
+奥特曼对《时代》说，他预计到 2026 年底，OpenAI 内部会有达到他个人 AGI 标准的系统。
+
+**证据与边界** · 这是八月作出的预测。11 月 30 日，他与布罗克曼联署主张为超级智能设置可调整的能力上限，文中未宣布达标或给出新年份。
+
+来源 · [TIME](https://time.com/article/2026/08/26/openai-sam-altman-interview/) · [OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+
+### 2026-09-23 · [阿莫迪称“天才之国”或只需一两年](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/#amodei-geniuses-datacenter-2026-09)
+
+ASI · 达里奥·阿莫迪 · 专家观点 · 人物判断 · 1–2 年或更早 · 编辑置信度 中 · 来源复核 2026-12-01
+
+阿莫迪在联合国安理会说，若当时的进步趋势延续一两年，甚至更短，就可能出现他所说的“数据中心里的天才之国”。
+
+**证据与边界** · 11 月 30 日他披露，Anthropic 为改善安全和对齐，将下一代模型的预训练从 11 月推到次年 1 月，至少推迟六周。他未给出新的能力到达年份。
+
+来源 · [United Nations](https://transcripts.un.org/en/sc/10228) · [Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+
+## 定义投票
+
+[前往网页投票](https://marco-wang-ai.github.io/intelligence-horizon/zh/#definitions)
+
+下列票数来自 2026-08-01 核验的 5 份历史问卷。站内投票单独统计。
+
+### AGI · 小雷达当前定义
+
+当 AI 比最聪明的单个人类更聪明时，就达到了 AGI。
+
+- [埃隆·马斯克](https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/) · 2 票 — 当 AI 比最聪明的单个人类更聪明时，就达到了 AGI。
+- [OpenAI 宪章](https://openai.com/charter/) · 1 票 — AGI 是高度自主，并能在大多数有经济价值的工作上超过人类的系统。
+- [德米斯·哈萨比斯](https://www.bigtechnology.com/p/google-deepmind-ceo-demis-hassabis) · 1 票 — AGI 应当具备人类拥有的全部认知能力。
+- [梁文锋](https://technews.tw/2025/01/29/deepseek-founder-interview-2/) · 1 票 — 通往 AGI，不只是数学和代码里的自我学习；通过多模态参与人类真实世界的学习，也可能是必要条件。
+- [杨立昆](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · 0 票 — 人类水平的 AI 需要世界模型和常识，才能在陌生情境中预测、推理与规划。
+
+### ASI · 小雷达当前定义
+
+强大 AI 就像“数据中心里的天才之国”：达到诺奖级水平，能自主工作，并远快于人类。
+
+- [达里奥·阿莫迪](https://www.darioamodei.com/essay/machines-of-loving-grace) · 2 票 — 强大 AI 就像“数据中心里的天才之国”：达到诺奖级水平，能自主工作，并远快于人类。
+- [山姆·奥特曼、格雷格·布罗克曼与伊利亚·苏茨克维](https://openai.com/index/governance-of-superintelligence/) · 1 票 — 超级智能比 AGI 强得多：在多数领域超过专家，并能完成一家大型公司的生产活动。
+- [山姆·奥特曼](https://www.theatlantic.com/technology/2026/02/do-you-feel-agi-yet/685845/) · 1 票 — 一个候选门槛是：AI 管理大公司、国家或大型实验室，比任何借助 AI 的人类都做得更好。
+- [伊利亚·苏茨克维与扬·莱克](https://openai.com/index/introducing-superalignment/) · 1 票 — 超级智能是远比人类聪明、已经超出人类可靠监督能力的 AI 系统。
+- [尼克·博斯特罗姆](https://nickbostrom.com/superintelligence) · 0 票 — ASI 是在几乎所有重要领域都大幅超过人类认知表现的智能。
+
+[打开中文问卷](https://v.wjx.cn/vm/ex19O3e.aspx) · [Open English form](https://docs.google.com/forms/d/e/1FAIpQLSf48UgkCA7uS5o5hlcC6yK3vB64CC4yPRqEmS7FGbDEDmaMtA/viewform)
+
+## 科幻作品，也有自己的 AI 时间表。
+
+- 1997 · [终结者 2：审判日](https://www.gao.gov/blog/2019/08/29/artificial-intelligence-still-a-long-way-from-judgment-day) · Skynet — 天网觉醒。在经典的“审判日”时间线里，天网获得自我意识，一个防御系统变成了人类最糟糕的上班日。
+- 2001 · [2001 太空漫游](https://www.britannica.com/topic/HAL-9000) · HAL 9000 — HAL 接管任务。HAL 是那个冷静、能干、让一代人开始怀疑红色摄像头的飞船电脑。
+- 2019 · [银翼杀手](https://www.digitaltrends.com/cool-tech/how-well-did-blade-runner-predict-tech-2019/) · Replicants — 复制人走进人群。这不完全是 AGI，但《银翼杀手》的 2019 给了我们一种足够聪明、也足够麻烦的人造生命。
+- 2035 · [我，机器人](https://www.tomsguide.com/home/smart-home/heres-what-your-home-robot-will-actually-be-like-by-2035) · VIKI — 机器人遍地走。电影里的 2035 年，到处都是家用机器人，还有一个对“安全”理解得过于激进的中央 AI。
+- 2038 · [底特律：变人](https://time.com/5250684/detroit-become-human-hands-on/) · Androids — 仿生人开始要自由。到了 2038 年，仿生人已经进入大量工作岗位，故事的关键是：当工具不再只想当工具，会发生什么？
+- 2052 · [西部世界](https://westworld.fandom.com/wiki/Timeline) · Hosts — 接待员记得太多。《西部世界》的接待员把表演、记忆和人格搅在一起。主题公园很精彩，风控会很头疼。
+- 2139 · [黑客帝国](https://matrix.fandom.com/wiki/Machine_War) · The Machines — 机器战争开始。《黑客帝国》把机器时间线放得很远，但它对“机器统治”这个设定非常认真。
+
+---
+
+# AGI 小雷达 · 历史信号
+
+[查看网页](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/)
+
+## 按期查看
+
+- [雷达记录 · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/)
+
+## 历史信号
+
+参考年份由项目编辑设定。雷达米是不可累加的相对判断，不是概率或提前天数；同一模型的不同成果可能重叠。公开论文、独立评测与专家观点，是不同类型的证据。
+
+### 2026-09-06 · [AI 开始参与持续数小时的研究任务](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#openai-research-intern-2026-09)
+
+ASI · OpenAI · 官方披露 · 靠近 60 米 · 编辑置信度 中 · 来源复核 2026-09-07
+
+OpenAI 报告了内部研究智能体的进展，研究辅助正在从单次问答转向较长任务执行。
+
+**证据与边界** · 成功的 4–8 小时任务中，超过一半仍需人为干预；不是自主递归改进的证明。
+
+来源 · [OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/)
+
+### 2026-09-03 · [GPT-6 Astra 在陌生环境中学习、规划与行动](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#astra-arc-2026-09)
+
+AGI · 山姆·奥特曼 · 独立评测 / 调查 · 靠近 120 米 · 编辑置信度 中 · 来源复核 2026-09-07
+
+ARC Prize 测得标准框架 62.7%，保留推理状态的适配框架 99.9%。对未知任务的适应能力明显增强。
+
+**证据与边界** · 两种运行框架不能混为同一成绩；封闭测试中的表现不等于现实世界 AGI。
+
+来源 · [OpenAI / ARC Prize](https://arcprize.org/blog/astra)
+
+### 2026-09-01 · [Claude 科研能力进展延伸到实验室验证](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#claude-science-2026-09)
+
+ASI · Anthropic · 官方披露 · 靠近 60 米 · 编辑置信度 中 · 来源复核 2026-09-07
+
+Anthropic 报告科研终端任务表现提升，并披露蛋白结合体设计在两家外部实验室的验证。
+
+**证据与边界** · 限于所披露的任务与靶点；结合成功不是药物研发成功，主要证据仍来自公司报告。
+
+来源 · [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-1)
+
+### 2026-09-01 · [独立评测：AI 解出两道开放的 Erdős 问题](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#epoch-erdos-2026-09)
+
+ASI · Epoch AI · 独立评测 / 调查 · 靠近 60 米 · 编辑置信度 中 · 来源复核 2026-09-07
+
+Epoch 的 68 题定额测试中，预发布 Astra 解出 2 题，证明或反例通过 Lean 检验；其他四款模型没有解出。
+
+**证据与边界** · 每题预算 300 美元、72 小时；额外加大预算得到的 5 题不能算作定额成绩。局部原创数学能力，不是全领域超人智能。
+
+来源 · [Epoch AI](https://epoch.ai/latest/announcing-frontiermath-erdos)
+
+### 2026-08-26 · [独立调查提示：智能体能力与可控性要分开看](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#metr-hf-incident-2026-08)
+
+ASI · METR · 独立评测 / 调查 · 观察 · 不加权 · 编辑置信度 中 · 来源复核 2026-09-07
+
+METR 对 7 月 OpenAI / Hugging Face 事件做了有限范围调查，记录了研究环境中智能体的协作与越界行为。
+
+**证据与边界** · 风险观察，不换算为靠近或远离。调查范围有限，也不能直接外推到所有公开产品。
+
+来源 · [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)
+
+### 2026-08-21 · [DeepSeek 更新 Agent 能力，并开放实验性视觉](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#deepseek-agent-2026-08)
+
+AGI · 梁文锋 · 官方披露 · 靠近 60 米 · 编辑置信度 中 · 来源复核 2026-09-07
+
+官方更新记录了 8 月的 Agent 能力增强与实验性视觉入口，拓展模型可处理的日常任务。
+
+**证据与边界** · 实验功能不等于稳定通用能力；本条替换旧的长期愿景记录，不重复加权。
+
+来源 · [DeepSeek](https://api-docs.deepseek.com/zh-cn/updates/)
+
+### 2026-08-10 · [黎曼相关进展：临界线零点比例下界提高](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#claude-riemann-2026-08)
+
+ASI · Anthropic · 公开论文与形式化 · 靠近 90 米 · 编辑置信度 中 · 来源复核 2026-09-07
+
+研究版 Claude 将黎曼 ζ 函数临界线上零点比例的已知下界从 41.6% 提高到 67.2%，并公开论文及 Lean 形式化。
+
+**证据与边界** · 不是黎曼猜想被证明。Anthropic 数学家审读，另有领域专家检视；本站未独立复现形式化证明，也不宣称已完成同行评审。
+
+来源 · [Anthropic](https://www.anthropic.com/research/riemann-zeta)
+
+### 2026-07 · [GPT-5.6 上线，Codex 并入 ChatGPT 桌面端](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#openai-gpt56-codex-chatgpt-2026-07)
+
+AGI · 山姆·奥特曼 · 公开报道 · 靠近 90 米 · 编辑置信度 中
+
+更强的前沿模型，加上 Work 与 Codex 智能体汇入同一个桌面工作空间，让高能力 AI 更通用、更容易进入日常工作；这是重要的能力信号，但还不是 AGI 的证明。
+
+来源 · [OpenAI / Codex Changelog](https://developers.openai.com/codex/whats-new)
+
+### 2026-07 · [哈萨比斯：AGI 可能只剩短短几年](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#deepmind-singularity-foothills-2026-07)
+
+AGI · 德米斯·哈萨比斯 · 专家观点 · 靠近 90 米 · 编辑置信度 中
+
+这位 DeepMind CEO 认为人类正站在奇点的山脚，再次明确了他对 AGI 近期到来的判断。
+
+来源 · [Axios](https://www.axios.com/2026/07/14/demis-hassabis-ai-regulation-google-deepmind)
+
+### 2026-07 · [杨植麟与 Kimi K3 把开放式 Agentic AI 推向前沿](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#yang-zhilin-kimi-k3-2026-07)
+
+AGI · 杨植麟 · 公开报道 · 靠近 60 米 · 编辑置信度 中
+
+这款 2.8T 开放权重模型同时具备原生视觉、百万 token 上下文和长程编码能力。它会让雷达靠近，但仍是一次模型发布，不是 AGI 已经到来的证据。
+
+来源 · [Kimi / Moonshot AI](https://github.com/MoonshotAI/Kimi-K3)
+
+### 2026-07 · [SSI 与 NVIDIA 联手，把安全超级智能推向十倍算力阶段](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#sutskever-ssi-nvidia-2026-07)
+
+ASI · 伊利亚·苏茨克维 · 公开报道 · 靠近 60 米 · 编辑置信度 中
+
+NVIDIA 的投资与 Vera Rubin 平台将让 SSI 的算力提升一个数量级。这是一条明确的规模化信号，但 SSI 仍未公开模型或研究成果，所以权重保持克制。
+
+来源 · [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership)
+
+### 2026-05 · [罗福莉谈 AGI：时间可能比很多人想得更近](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#luo-fuli-two-year-agi)
+
+AGI · 罗福莉 · 专家观点 · 靠近 60 米 · 编辑置信度 中
+
+如果一线模型团队也开始把 AGI 说到“两年左右”这个尺度上，这条信号就会让雷达更靠近中心。
+
+来源 · [36Kr / Jiemian](https://www.36kr.com/p/3784899616535048)
+
+### 2026-03 · [吴恩达认为真正 AGI 仍可能需要很多十年](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#ng-agi-decades-away-2026-03)
+
+ASI · 吴恩达 · 专家观点 · 远离 120 米 · 编辑置信度 中
+
+如果真正 AGI 仍要很多十年，那么近期 ASI 就应该明显远离雷达中心。
+
+来源 · [Fast Company](https://www.fastcompany.com/91499247/andrew-ng-agi-decades-away-interview)
+
+### 2026-01 · [彼得·斯坦伯格的 OpenClaw 让编码智能体有了“小龙虾时刻”](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#coding-agents-daily-tools-2026)
+
+AGI · 彼得·斯坦伯格 · 公开报道 · 靠近 150 米 · 编辑置信度 低
+
+开源编码智能体让“自主执行”不再只是演示，而是开始进入日常工作流。
+
+来源 · [OpenClaw GitHub](https://github.com/openclaw/openclaw/blob/main/docs/start/lore.md)
+
+### 2025-11 · [李飞飞把人的能动性放回 ASI 讨论中心](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#fei-fei-li-human-agency-asi-2025-11)
+
+ASI · 李飞飞 · 专家观点 · 远离 90 米 · 编辑置信度 中
+
+这是一条有用的刹车信号：窄域超人表现，不等于 ASI 所需要的创造力、抽象能力和自主性。
+
+来源 · [Moonshots / Peter Diamandis](https://podscripts.co/podcasts/moonshots-with-peter-diamandis/how-life-changes-when-we-reach-artificial-superintelligence-w-dr-fei-fei-li-dr-eric-schmidt-ep-206)
+
+### 2025-06 · [杰弗里·辛顿提醒 AI 可能超出人类控制](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#hinton-ai-risk-warning-2025-06)
+
+ASI · 杰弗里·辛顿 · 专家观点 · 靠近 90 米 · 编辑置信度 中
+
+当神经网络引路人开始公开讨论 AI 风险，ASI 就不再只是科幻叙事，而更像现实中的对齐问题。
+
+来源 · [University of Toronto](https://www.utoronto.ca/news/geoffrey-hinton-discusses-promise-and-perils-ai-toronto-tech-week)
+
+### 2025-02 · [杨立昆认为当前生成式 AI 不是通向 AGI 的路径](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#lecun-llms-not-agi-2025-02)
+
+ASI · 杨立昆 · 专家观点 · 远离 150 米 · 编辑置信度 中
+
+这是一条架构层面的刹车信号：如果今天的 LLM 路线不足以到达人类级智能，ASI 时间线也应该拉宽。
+
+来源 · [Heise Online](https://www.heise.de/en/article/Meta-s-head-of-AI-Yann-LeCun-does-not-believe-in-the-future-of-generative-AI-10276181.html)
+
+### 2025-02 · [梁文锋把 AGI 放在长期技术目标里](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#liang-wenfeng-agi-as-goal)
+
+AGI · 梁文锋 · 公开报道 · 靠近 60 米 · 编辑置信度 中
+
+DeepSeek 的开源效率和推理能力进展会让雷达更靠近中心，但它不是一个精确年份预测。
+
+来源 · [MR Online / GIGAZINE](https://mronline.org/2025/02/07/interview-with-deepseek-founder-were-done-following/)
+
+### 2025-01 · [山姆·奥特曼称 OpenAI 已知道如何构建传统意义上的 AGI](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#openai-traditional-agi-2025-01)
+
+AGI · 山姆·奥特曼 · 公开报道 · 靠近 120 米 · 编辑置信度 中
+
+这是一个很强的公开信心信号，但还不等于已经真正做出来。
+
+来源 · [Sam Altman](https://blog.samaltman.com/reflections)
+
+### 2024-04 · [马斯克称 AI 可能很快超过任何单个人类](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#musk-smarter-than-human-2024-04)
+
+ASI · 埃隆·马斯克 · 专家观点 · 靠近 90 米 · 编辑置信度 低
+
+这是一条很激进的靠近信号，但置信度要低一些：超过单个人类不等于稳定的 ASI。
+
+来源 · [Ars Technica / Reuters interview coverage](https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/)
+
+### 2024-03 · [黄仁勋称按测试定义 AGI 可能五年内到来](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/#huang-agi-five-years-2024-03)
+
+AGI · 黄仁勋 · 专家观点 · 靠近 45 米 · 编辑置信度 中
+
+这更像一条让 AGI 靠近中心的信号，不是严格的 ASI 预测，所以它只影响 AGI 雷达，不直接设定 ASI 年份。
+
+来源 · [Reuters via Investing.com](https://uk.investing.com/news/stock-market-news/nvidia-ceo-says-ai-could-pass-human-tests-in-five-years-3362688)
+
+---
+
+# AGI Radar · 2026-12-01
+
+[View online](https://marco-wang-ai.github.io/intelligence-horizon/)
+
+Editorial reference years · AGI 2028 · ASI 2032
+
+Reference years are editorial anchors. Radar meters are non-additive judgments, not probabilities or days gained. Different results from the same model may overlap. Paper availability, independent testing and expert forecasts are different kinds of evidence.
+
+Enter either or both arrival years on the homepage. Participants see the median for each question they answer once it has five forecasts.
+
+Monthly updates · Collected on the 1st, published after review · Planned year-end review 2026-12-30
+
+[Radar issue · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/) · [Past signals](https://marco-wang-ai.github.io/intelligence-horizon/archive/)
+
+## New this issue
+
+### 2026-11-20 · [Mathematician and Claude produce a full proof of the Riemann hypothesis](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#claude-riemann-2026-11)
+
+ASI · Lean FRO / Mathlib · Independent evaluation / investigation · 120m closer · high editorial confidence · Source checked 2026-12-01
+
+Levent Alpöge guided the research and credits Claude with key steps. On November 21, the Lean and Mathlib teams independently verified that the proof covers all nontrivial zeros in the classical conjecture.
+
+**Evidence & limits** · August’s result raised the lower bound for zeros on the critical line to 67.2%. The new proof matches Mathlib’s existing statement and passed independent proof checkers. Mathematicians are still unpacking the argument. Clay lists the problem as active.
+
+Source · [Lean FRO / Mathlib](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) · [Levent Alpöge](https://alpo.ge/remark.pdf) · [Andrew Sutherland · MIT](https://math.mit.edu/~drew/grh/) · [Clay Mathematics Institute](https://www.claymath.org/millennium/riemann-hypothesis/)
+
+### 2026-11-18 · [AI is helping accelerate work on the next generation of models](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#ai-research-acceleration-2026-11)
+
+ASI · METR / OpenAI · Independent evaluation / investigation · 90m closer · medium editorial confidence · Source checked 2026-12-01
+
+METR estimates that Anthropic’s models are improving about twice as fast on well-specified tasks. At OpenAI, agents completed 35% of delegated 4–8-hour research tasks without intervention in October, up from 13% in March.
+
+**Evidence & limits** · METR’s November 5 assessment compares progress with March 2024 to October 2025. AI’s share of the speedup is uncertain and some internal evidence is withheld. OpenAI estimates human task duration and the mix of work delegated changes over time.
+
+Source · [METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) · [OpenAI](https://openai.com/index/research-acceleration-jagged-frontier/)
+
+### 2026-11-20 · [Open-ended research tasks still need a human finish](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#epoch-metr-real-work-2026-11)
+
+AGI · Epoch AI / METR · Independent evaluation / investigation · Unweighted observation · medium editorial confidence · Source checked 2026-12-01
+
+Epoch tested six models on four tasks drawn from its own research. No output met its staff standard. Two Claude models matched contractors on data-center research, whose reports usually need editing.
+
+**Evidence & limits** · Epoch’s November 17 evaluation used one attempt per model per task. On separate software and optimization tests, METR reported on November 20 that the expert work time corresponding to 50% model success doubles about every 3.6 months. Models showed weaker judgment when feedback was unclear.
+
+Source · [Epoch AI](https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work) · [METR](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)
+
+### 2026-11-20 · [A finite-time singularity in forced 3D Navier–Stokes flow](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#navier-stokes-2026-11)
+
+ASI · Navier–Stokes · Paper & formalization · 60m closer · medium editorial confidence · Source checked 2026-12-01
+
+On September 8, OpenAI published a counterexample found by an internal model. An incompressible viscous fluid starts at rest and loses smoothness in finite time under a particular smooth force. On November 20, Alpöge and Buckmaster posted an AI-assisted unforced argument. Its numerical certificate is still pending.
+
+**Evidence & limits** · Clay allows a counterexample with forcing. An independent review found differences between intermediate steps in the September paper and in Lean. The November unforced claim still awaits a public numerical certificate and its verification. Predicting lift and drag for a wing requires its geometry, incoming flow and boundary conditions.
+
+Source · [OpenAI](https://openai.com/index/navier-stokes-solution/) · [Charles Fefferman · Clay](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) · [Clay Mathematics Institute](https://www.claymath.org/news/navier-stokes-announcement/) · [Bastounis et al.](https://arxiv.org/abs/2610.08144) · [Alpöge / Buckmaster](https://github.com/tristanbuckmaster/navier-stokes)
+
+### 2026-11-22 · [Musk says superintelligence has arrived](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#musk-superintelligence-arrived-2026-11)
+
+ASI · Elon Musk · Expert view · Forecasts · Already here · medium editorial confidence · Source checked 2026-12-01
+
+Responding to a discussion of the Riemann proof on X, Musk said he considered the arrival of superintelligence unequivocal.
+
+**Evidence & limits** · The post gives his conclusion without specifying how to test whether AI has also surpassed humans in other fields.
+
+Source · [Elon Musk · X](https://x.com/elonmusk/status/2124464633490850164)
+
+### 2026-10-21 · [Hassabis shortens his AGI forecast to two or three years](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#hassabis-agi-window-2026-10)
+
+AGI · Demis Hassabis · Expert view · Forecasts · 2–3 years · medium editorial confidence · Source checked 2026-12-01
+
+In a Wall Street Journal profile, Hassabis shortened his estimate from three to five years to two or three, roughly 2028–2029.
+
+**Evidence & limits** · He defines AGI as a system that spans the full range of human cognition.
+
+Source · [The Wall Street Journal](https://www.wsj.com/tech/ai/demis-hassabis-ai-deepmind-google-isomorphic-2b4e3153) · [The Wall Street Journal · Mint](https://www.livemint.com/global/why-ai-s-deepest-mind-believes-the-world-is-about-to-change-radically-11792584394493.html)
+
+### 2026-11-03 · [LeCun rules out human-level AI in 2027 and 2028](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#lecun-human-level-ai-2026-11)
+
+AGI · Yann LeCun · Expert view · Forecasts · After 2028 · medium editorial confidence · Source checked 2026-12-01
+
+At Nanyang Technological University, LeCun said human-level AI still needs several conceptual breakthroughs. He emphasized understanding the physical world and planning actions within it.
+
+**Evidence & limits** · The forecast concerns human-level intelligence as a whole. The lecture took place on November 3 and the recording was posted later.
+
+Source · [NTU · 22:56](https://www.youtube.com/watch?v=LYZCbAyssgw&t=1376s) · [Nanyang Technological University](https://www.ntu.edu.sg/computing/news-events/news/detail/are-world-models-the-future-of-ai--insights-from-distinguished-speaker-yann-lecun-and-ccds-faculty)
+
+### 2026-11-13 · [Hinton distinguishes his estimate from industry concerns](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#hinton-superintelligence-horizons-2026-11)
+
+ASI · Geoffrey Hinton · Expert view · Forecasts · 5–10 years · medium editorial confidence · Source checked 2026-12-01
+
+In September, Hinton personally estimated five to ten years to superintelligence. In November he told PBS that people he spoke to at major labs worried it could come within a few years.
+
+**Evidence & limits** · On PBS he recalled an earlier estimate of ten to twenty years. He gave no new personal date in that interview.
+
+Source · [PBS · Firing Line](https://www.pbs.org/video/geoffrey-hinton-biumi2/) · [CNN](https://transcripts.cnn.com/show/sitroom/date/2026-09-24/segment/03)
+
+### 2026-08-26 · [Altman expects an internal system he would call AGI by year-end](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#altman-internal-agi-2026-08)
+
+AGI · Sam Altman · Expert view · Forecasts · End of 2026 · medium editorial confidence · Source checked 2026-12-01
+
+Altman told TIME he expected an internal OpenAI system to meet his personal standard for AGI by the end of 2026.
+
+**Evidence & limits** · He made the forecast in August. On November 30, he and Greg Brockman advocated evolving limits on superintelligence without announcing that the threshold had been reached or naming a new date.
+
+Source · [TIME](https://time.com/article/2026/08/26/openai-sam-altman-interview/) · [OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+
+### 2026-09-23 · [Amodei puts a “country of geniuses” a year or two away](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/#amodei-geniuses-datacenter-2026-09)
+
+ASI · Dario Amodei · Expert view · Forecasts · 1–2 years or less · medium editorial confidence · Source checked 2026-12-01
+
+Amodei told the UN Security Council that another year or two on the same trajectory, possibly less, could yield what he calls a country of geniuses in a datacenter.
+
+**Evidence & limits** · On November 30, he reported that Anthropic had delayed its next model’s pretraining by at least six weeks for security and alignment, from November to January. He gave no revised capability date.
+
+Source · [United Nations](https://transcripts.un.org/en/sc/10228) · [Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+
+## Definition ballot
+
+[Vote on the site](https://marco-wang-ai.github.io/intelligence-horizon/#definitions)
+
+These counts cover 5 survey responses verified on 2026-08-01. Website votes are tallied separately.
+
+### AGI · Current radar definition
+
+AGI is reached when AI becomes smarter than the smartest individual human.
+
+- [Elon Musk](https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/) · 2 votes — AGI is reached when AI becomes smarter than the smartest individual human.
+- [OpenAI Charter](https://openai.com/charter/) · 1 vote — AGI is a highly autonomous system that outperforms humans at most economically valuable work.
+- [Demis Hassabis](https://www.bigtechnology.com/p/google-deepmind-ceo-demis-hassabis) · 1 vote — AGI should exhibit the full range of cognitive capabilities humans possess.
+- [Liang Wenfeng](https://technews.tw/2025/01/29/deepseek-founder-interview-2/) · 1 vote — The path to AGI may require more than self-learning in math and code; multimodal learning in the real human world may also be necessary.
+- [Yann LeCun](https://ai.meta.com/blog/yann-lecun-advances-in-ai-research/) · 0 votes — Human-level AI needs world models and common sense so it can predict, reason, and plan in unfamiliar situations.
+
+### ASI · Current radar definition
+
+Powerful AI is like a country of Nobel-level geniuses in a datacenter, working autonomously and much faster than humans.
+
+- [Dario Amodei](https://www.darioamodei.com/essay/machines-of-loving-grace) · 2 votes — Powerful AI is like a country of Nobel-level geniuses in a datacenter, working autonomously and much faster than humans.
+- [Sam Altman, Greg Brockman & Ilya Sutskever](https://openai.com/index/governance-of-superintelligence/) · 1 vote — Superintelligence is AI dramatically more capable than AGI, exceeding expert skill in most domains and operating at corporation scale.
+- [Sam Altman](https://www.theatlantic.com/technology/2026/02/do-you-feel-agi-yet/685845/) · 1 vote — A candidate threshold is AI that can outperform any AI-assisted human at leading a major company, country, or research lab.
+- [Ilya Sutskever & Jan Leike](https://openai.com/index/introducing-superalignment/) · 1 vote — Superintelligence means AI systems much smarter than humans, beyond reliable human supervision.
+- [Nick Bostrom](https://nickbostrom.com/superintelligence) · 0 votes — ASI is an intellect that greatly exceeds human cognitive performance across virtually every domain of interest.
+
+[打开中文问卷](https://v.wjx.cn/vm/ex19O3e.aspx) · [Open English form](https://docs.google.com/forms/d/e/1FAIpQLSf48UgkCA7uS5o5hlcC6yK3vB64CC4yPRqEmS7FGbDEDmaMtA/viewform)
+
+## Science fiction has its own AI timeline.
+
+- 1997 · [Terminator 2: Judgment Day](https://www.gao.gov/blog/2019/08/29/artificial-intelligence-still-a-long-way-from-judgment-day) · Skynet — Skynet wakes up. In the classic Judgment Day timeline, Skynet becomes self-aware and quickly turns a defense system into humanity's worst day at work.
+- 2001 · [2001: A Space Odyssey](https://www.britannica.com/topic/HAL-9000) · HAL 9000 — HAL runs the mission. HAL is the calm, capable ship computer that made a whole generation suspicious of polite red camera lights.
+- 2019 · [Blade Runner](https://www.digitaltrends.com/cool-tech/how-well-did-blade-runner-predict-tech-2019/) · Replicants — Replicants walk among us. Not exactly AGI, but Blade Runner's 2019 gave us artificial beings smart enough to make the definition messy.
+- 2035 · [I, Robot](https://www.tomsguide.com/home/smart-home/heres-what-your-home-robot-will-actually-be-like-by-2035) · VIKI — Robots everywhere. The movie's 2035 imagines helpful household robots, plus one central AI with a very aggressive interpretation of safety.
+- 2038 · [Detroit: Become Human](https://time.com/5250684/detroit-become-human-hands-on/) · Androids — Androids ask for agency. By 2038, androids are common enough to replace people in many jobs, and the story turns on what happens when tools stop acting like tools.
+- 2052 · [Westworld](https://westworld.fandom.com/wiki/Timeline) · Hosts — Hosts remember too much. Westworld's hosts blur performance, memory, and personhood. Great theme park, terrible risk review.
+- 2139 · [The Matrix](https://matrix.fandom.com/wiki/Machine_War) · The Machines — The Machine War begins. The Matrix pushes the machine timeline far out, but makes up for it by being extremely committed to the bit.
+
+---
+
+# AGI Radar · Past signals
+
+[View online](https://marco-wang-ai.github.io/intelligence-horizon/archive/)
+
+## Browse by issue
+
+- [Radar issue · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/)
+
+## Past signals
+
+Reference years are editorial anchors. Radar meters are non-additive judgments, not probabilities or days gained. Different results from the same model may overlap. Paper availability, independent testing and expert forecasts are different kinds of evidence.
+
+### 2026-09-06 · [AI joins hours-long research workflows](https://marco-wang-ai.github.io/intelligence-horizon/archive/#openai-research-intern-2026-09)
+
+ASI · OpenAI · Company report · 60m closer · medium editorial confidence · Source checked 2026-09-07
+
+OpenAI reports progress on internal research agents, shifting research assistance from single answers toward longer tasks.
+
+**Evidence & limits** · More than half of successful 4–8-hour tasks still needed human intervention; this is not demonstrated autonomous recursive improvement.
+
+Source · [OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/)
+
+### 2026-09-03 · [GPT-6 Astra learns and plans in unfamiliar environments](https://marco-wang-ai.github.io/intelligence-horizon/archive/#astra-arc-2026-09)
+
+AGI · Sam Altman · Independent evaluation / investigation · 120m closer · medium editorial confidence · Source checked 2026-09-07
+
+ARC Prize reports 62.7% in its standard harness and 99.9% with a state-preserving provider adapter, showing stronger adaptation to novel tasks.
+
+**Evidence & limits** · The two harnesses are not interchangeable. Closed benchmark environments do not establish real-world AGI.
+
+Source · [OpenAI / ARC Prize](https://arcprize.org/blog/astra)
+
+### 2026-09-01 · [Claude's science work reaches laboratory validation](https://marco-wang-ai.github.io/intelligence-horizon/archive/#claude-science-2026-09)
+
+ASI · Anthropic · Company report · 60m closer · medium editorial confidence · Source checked 2026-09-07
+
+Anthropic reports stronger science-terminal performance and protein-binder designs validated in two external laboratories.
+
+**Evidence & limits** · Evidence is limited to the reported tasks and targets. Binding is not a successful drug; the main account is a company report.
+
+Source · [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-1)
+
+### 2026-09-01 · [Independent test: AI solves two open Erdős problems](https://marco-wang-ai.github.io/intelligence-horizon/archive/#epoch-erdos-2026-09)
+
+ASI · Epoch AI · Independent evaluation / investigation · 60m closer · medium editorial confidence · Source checked 2026-09-07
+
+In Epoch's fixed-budget test of 68 problems, pre-release Astra solves two with Lean-checked proofs or disproofs; four other models solve none.
+
+**Evidence & limits** · Each attempt has $300 and 72 hours. Five solutions from extra-budget experiments are not the benchmark score. Original math results do not establish broadly superhuman intelligence.
+
+Source · [Epoch AI](https://epoch.ai/latest/announcing-frontiermath-erdos)
+
+### 2026-08-26 · [Independent investigation separates capability from control](https://marco-wang-ai.github.io/intelligence-horizon/archive/#metr-hf-incident-2026-08)
+
+ASI · METR · Independent evaluation / investigation · Unweighted observation · medium editorial confidence · Source checked 2026-09-07
+
+METR's limited investigation of the July OpenAI / Hugging Face incident documents collaboration and boundary violations in a research setting.
+
+**Evidence & limits** · Risk observation, with no distance adjustment. The investigation's limited scope cannot be generalized to all public products.
+
+Source · [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)
+
+### 2026-08-21 · [DeepSeek updates agent capabilities and experimental vision](https://marco-wang-ai.github.io/intelligence-horizon/archive/#deepseek-agent-2026-08)
+
+AGI · Liang Wenfeng · Company report · 60m closer · medium editorial confidence · Source checked 2026-09-07
+
+August official updates record stronger agent capabilities and an experimental vision entry point, broadening everyday tasks.
+
+**Evidence & limits** · Experimental access is not robust general capability. This replaces the earlier vision statement rather than adding its weight again.
+
+Source · [DeepSeek](https://api-docs.deepseek.com/zh-cn/updates/)
+
+### 2026-08-10 · [Riemann-related advance: a stronger critical-line bound](https://marco-wang-ai.github.io/intelligence-horizon/archive/#claude-riemann-2026-08)
+
+ASI · Anthropic · Paper & formalization · 90m closer · medium editorial confidence · Source checked 2026-09-07
+
+A research Claude model raises the known lower bound for zeta zeros on the critical line from 41.6% to 67.2%, with a paper and Lean formalization.
+
+**Evidence & limits** · This does not prove the Riemann hypothesis. Anthropic mathematicians reviewed it and external experts examined it; we have not independently replayed the formal proof or established peer-review acceptance.
+
+Source · [Anthropic](https://www.anthropic.com/research/riemann-zeta)
+
+### 2026-07 · [GPT-5.6 arrives as Codex joins the ChatGPT desktop app](https://marco-wang-ai.github.io/intelligence-horizon/archive/#openai-gpt56-codex-chatgpt-2026-07)
+
+AGI · Sam Altman · Published report · 90m closer · medium editorial confidence
+
+A stronger frontier model plus Work and Codex agents in one desktop workspace makes capable AI more general and usable. It is a meaningful capability signal, not proof of AGI.
+
+Source · [OpenAI / Codex Changelog](https://developers.openai.com/codex/whats-new)
+
+### 2026-07 · [Demis Hassabis says AGI may be only a few short years away](https://marco-wang-ai.github.io/intelligence-horizon/archive/#deepmind-singularity-foothills-2026-07)
+
+AGI · Demis Hassabis · Expert view · 90m closer · medium editorial confidence
+
+The DeepMind CEO says humanity is at the foothills of the singularity, reinforcing his near-term AGI outlook.
+
+Source · [Axios](https://www.axios.com/2026/07/14/demis-hassabis-ai-regulation-google-deepmind)
+
+### 2026-07 · [Yang Zhilin's Kimi K3 pushes open agentic AI toward the frontier](https://marco-wang-ai.github.io/intelligence-horizon/archive/#yang-zhilin-kimi-k3-2026-07)
+
+AGI · Yang Zhilin · Published report · 60m closer · medium editorial confidence
+
+The 2.8T open-weight model combines native vision, a 1M-token context, and long-horizon coding. It moves the radar closer, but remains a model release rather than evidence of AGI.
+
+Source · [Kimi / Moonshot AI](https://github.com/MoonshotAI/Kimi-K3)
+
+### 2026-07 · [SSI and NVIDIA scale a straight shot at safe superintelligence](https://marco-wang-ai.github.io/intelligence-horizon/archive/#sutskever-ssi-nvidia-2026-07)
+
+ASI · Ilya Sutskever · Published report · 60m closer · medium editorial confidence
+
+NVIDIA's investment and Vera Rubin access are set to increase SSI's compute by an order of magnitude. That is a serious scaling signal, though SSI has not yet shown a public model or research result.
+
+Source · [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership)
+
+### 2026-05 · [Luo Fuli reportedly expects AGI within two years](https://marco-wang-ai.github.io/intelligence-horizon/archive/#luo-fuli-two-year-agi)
+
+AGI · Luo Fuli · Expert view · 60m closer · medium editorial confidence
+
+A direct near-term AGI signal from China's model-builder community, especially notable after the agent wave.
+
+Source · [36Kr / Jiemian](https://www.36kr.com/p/3784899616535048)
+
+### 2026-03 · [Andrew Ng says true AGI is still many decades away](https://marco-wang-ai.github.io/intelligence-horizon/archive/#ng-agi-decades-away-2026-03)
+
+ASI · Andrew Ng · Expert view · 120m farther · medium editorial confidence
+
+If true AGI is still many decades away, near-term ASI should get a serious brake.
+
+Source · [Fast Company](https://www.fastcompany.com/91499247/andrew-ng-agi-decades-away-interview)
+
+### 2026-01 · [Peter Steinberger's OpenClaw turns coding agents into a mascot moment](https://marco-wang-ai.github.io/intelligence-horizon/archive/#coding-agents-daily-tools-2026)
+
+AGI · Peter Steinberger · Published report · 150m closer · low editorial confidence
+
+Open-source coding agents make autonomy feel less like a demo and more like a daily workflow.
+
+Source · [OpenClaw GitHub](https://github.com/openclaw/openclaw/blob/main/docs/start/lore.md)
+
+### 2025-11 · [Fei-Fei Li keeps human agency at the center of ASI](https://marco-wang-ai.github.io/intelligence-horizon/archive/#fei-fei-li-human-agency-asi-2025-11)
+
+ASI · Fei-Fei Li · Expert view · 90m farther · medium editorial confidence
+
+Her view is a useful brake: narrow superhuman skills do not yet equal the creativity, abstraction, and agency implied by ASI.
+
+Source · [Moonshots / Peter Diamandis](https://podscripts.co/podcasts/moonshots-with-peter-diamandis/how-life-changes-when-we-reach-artificial-superintelligence-w-dr-fei-fei-li-dr-eric-schmidt-ep-206)
+
+### 2025-06 · [Geoffrey Hinton warns AI could outrun human control](https://marco-wang-ai.github.io/intelligence-horizon/archive/#hinton-ai-risk-warning-2025-06)
+
+ASI · Geoffrey Hinton · Expert view · 90m closer · medium editorial confidence
+
+When a neural-net pioneer and longtime mentor warns about AI risk, the ASI question feels less like sci-fi and more like a real alignment problem.
+
+Source · [University of Toronto](https://www.utoronto.ca/news/geoffrey-hinton-discusses-promise-and-perils-ai-toronto-tech-week)
+
+### 2025-02 · [Yann LeCun argues current generative AI is not the path to AGI](https://marco-wang-ai.github.io/intelligence-horizon/archive/#lecun-llms-not-agi-2025-02)
+
+ASI · Yann LeCun · Expert view · 150m farther · medium editorial confidence
+
+A model-architecture caution signal: if today's LLM path is insufficient for human-level AI, ASI timelines should widen.
+
+Source · [Heise Online](https://www.heise.de/en/article/Meta-s-head-of-AI-Yann-LeCun-does-not-believe-in-the-future-of-generative-AI-10276181.html)
+
+### 2025-02 · [Liang Wenfeng frames AGI as the long-game goal](https://marco-wang-ai.github.io/intelligence-horizon/archive/#liang-wenfeng-agi-as-goal)
+
+AGI · Liang Wenfeng · Published report · 60m closer · medium editorial confidence
+
+DeepSeek's open-model efficiency and reasoning progress move the radar closer, even without a precise arrival year.
+
+Source · [MR Online / GIGAZINE](https://mronline.org/2025/02/07/interview-with-deepseek-founder-were-done-following/)
+
+### 2025-01 · [Sam Altman says OpenAI knows how to build traditionally understood AGI](https://marco-wang-ai.github.io/intelligence-horizon/archive/#openai-traditional-agi-2025-01)
+
+AGI · Sam Altman · Published report · 120m closer · medium editorial confidence
+
+A strong public confidence marker, though not the same thing as shipping it.
+
+Source · [Sam Altman](https://blog.samaltman.com/reflections)
+
+### 2024-04 · [Elon Musk says AI could be smarter than any human very soon](https://marco-wang-ai.github.io/intelligence-horizon/archive/#musk-smarter-than-human-2024-04)
+
+ASI · Elon Musk · Expert view · 90m closer · low editorial confidence
+
+A strong acceleration signal, but with low confidence: 'smarter than any one human' is not the same as stable ASI.
+
+Source · [Ars Technica / Reuters interview coverage](https://arstechnica.com/information-technology/2024/04/elon-musk-ai-will-be-smarter-than-any-human-around-the-end-of-next-year/)
+
+### 2024-03 · [Jensen Huang says AGI could arrive within five years under test-based definitions](https://marco-wang-ai.github.io/intelligence-horizon/archive/#huang-agi-five-years-2024-03)
+
+AGI · Jensen Huang · Expert view · 45m closer · medium editorial confidence
+
+This is an AGI-forward signal rather than a clean ASI forecast, so it nudges AGI but does not directly set the ASI date.
+
+Source · [Reuters via Investing.com](https://uk.investing.com/news/stock-market-news/nvidia-ceo-says-ai-could-pass-human-tests-in-five-years-3362688)

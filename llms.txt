@@ -1,0 +1,20 @@
+# AGI Radar / AGI 小雷达
+
+> Compare AGI and ASI forecasts, AI research milestones and independent evaluations with original sources and a monthly record of changes.
+> 对照科学家和 AI 实验室负责人对 AGI、ASI 的时间判断，跟踪科研进展与独立评测。按月整理，附原始出处和历次记录。
+
+## 中文
+
+- [AGI 小雷达 · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/zh/index.md)
+- [雷达记录 · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/zh/issues/2026-12-01/index.md)
+- [AGI 小雷达 · 历史信号](https://marco-wang-ai.github.io/intelligence-horizon/zh/archive/index.md)
+
+## English
+
+- [AGI Radar · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/index.md)
+- [Radar issue · 2026-12-01](https://marco-wang-ai.github.io/intelligence-horizon/issues/2026-12-01/index.md)
+- [AGI Radar · Past signals](https://marco-wang-ai.github.io/intelligence-horizon/archive/index.md)
+
+## Optional
+
+- [Bilingual full text / 双语全文](https://marco-wang-ai.github.io/intelligence-horizon/llms-full.txt)
